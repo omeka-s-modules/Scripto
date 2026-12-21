@@ -36,7 +36,7 @@ $this->htmlElement('body')->appendAttribute('class', 'scripto media show');
 
 <div id="wikitext" class="active section">
     <div id="wikitext-layout" class="horizontal">
-        <h3><?php echo $media->displayTitle(); ?></h3>
+        <h3><?php echo $this->escapeHtml($media->displayTitle()); ?></h3>
         <button type="button" id="fullscreen"><span class="go-fullscreen"><?php echo $this->translate('Go full screen'); ?></span><span class="exit-fullscreen"><?php echo $this->translate('Exit full screen'); ?></span></button>
         <div class="layout">
             <label><?php echo $this->translate('Layout'); ?></label>
@@ -52,7 +52,7 @@ $this->htmlElement('body')->appendAttribute('class', 'scripto media show');
             </div>
             <?php endif; ?>
             <div class="textarea-flex">
-                <textarea disabled rows="12" aria-label="<?php echo $this->translate('Wikitext'); ?>"><?php echo $sMedia->pageWikitext(0, $revision['revid'] ?? null); ?></textarea>
+                <textarea disabled rows="12" aria-label="<?php echo $this->translate('Wikitext'); ?>"><?php echo $this->escapeHtml($sMedia->pageWikitext(0, $revision['revid'] ?? null)); ?></textarea>
             </div>
         </div>
     </div>

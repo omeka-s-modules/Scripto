@@ -4,7 +4,7 @@ $this->headScript()->appendFile($this->assetUrl('js/common/media.js', 'Scripto')
 $this->headScript()->appendFile($this->assetUrl('js/LmlEditor.js', 'Scripto'));
 
 $this->scripto()->postTitle(sprintf($this->scripto()->translate($project->mediaType(), '%s: Media #%s'), $sItem->link($item->displayTitle()), $sMedia->position()));
-$this->scripto()->postSubtitle(sprintf($this->translate('Original title: %s'), $media->displayTitle()));
+$this->scripto()->postSubtitle(sprintf($this->translate('Original title: %s'), $this->escapeHtml($media->displayTitle())));
 ?>
 <?php echo $this->form()->openTag($mediaForm); ?>
 <?php echo $this->formElement($mediaForm->get('mediapublicappform_csrf')); ?>
@@ -25,7 +25,7 @@ $this->scripto()->postSubtitle(sprintf($this->translate('Original title: %s'), $
     </div>
     <div id="wikitext" class="resource-content">
         <div id="wikitext-layout" class="horizontal">
-            <h3><?php echo sprintf($this->scripto()->translate($project->mediaType(), '%s: Media #%s'), $item->displayTitle(), $sMedia->position()); ?></h3>
+            <h3><?php echo sprintf($this->scripto()->translate($project->mediaType(), '%s: Media #%s'), $this->escapeHtml($item->displayTitle()), $sMedia->position()); ?></h3>
             <button type="button" id="fullscreen"><span class="go-fullscreen"><?php echo $this->translate('Go full screen'); ?></span><span class="exit-fullscreen"><?php echo $this->translate('Exit full screen'); ?></span></button>
             <div class="layout">
                 <label><?php echo $this->translate('Layout'); ?></label>

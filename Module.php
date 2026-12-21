@@ -381,7 +381,8 @@ class Module extends AbstractModule
         $acl->allow(
             null,
             'Scripto\Entity\ScriptoMedia',
-            'update'
+            'update',
+            $viewerAssertion
         );
         $acl->allow(
             null,

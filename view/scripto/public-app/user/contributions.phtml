@@ -1,5 +1,5 @@
 <?php
-$this->scripto()->postTitle(sprintf($this->translate('Contributions by %s'), $user['name']));
+$this->scripto()->postTitle(sprintf($this->translate('Contributions by %s'), $this->escapeHtml($user['name'])));
 ?>
 <div class="resource-content">
     <div class="browse-controls">

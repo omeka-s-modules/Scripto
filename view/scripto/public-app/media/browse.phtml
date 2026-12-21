@@ -1,5 +1,5 @@
 <?php
-$this->scripto()->postTitle($item->displayTitle());
+$this->scripto()->postTitle($this->escapeHtml($item->displayTitle()));
 ?>
 <div class="resource-content">
     <?php if ($itemMetadata = $item->displayValues()): ?>
@@ -91,7 +91,7 @@ $this->scripto()->postTitle($item->displayTitle());
                             ])); ?>
                             <div class="title-meta">
                                 <span class="original-number"><?php echo $sMedia->linkRaw(sprintf('#%s', $sMedia->position())); ?></span>
-                                <span class="original-title"><?php echo $sMedia->linkRaw($sMedia->media()->displayTitle()); ?></span>
+                                <span class="original-title"><?php echo $sMedia->linkRaw($this->escapeHtml($sMedia->media()->displayTitle())); ?></span>
                                 <?php echo $sMedia->linkRaw($this->scripto()->translate($project->contentType(), 'Edit'), 'edit', [
                                     'class' => 'edit-link',
                                 ]); ?>
@@ -116,7 +116,7 @@ $this->scripto()->postTitle($item->displayTitle());
                     'alt' => $this->scripto()->translate($project->mediaType(), 'Primary media')
                 ])); ?>
                 <h4><span class="original-number"><?php echo $sMedia->linkRaw(sprintf('#%s', $sMedia->position())); ?></span>
-                <span class="original-title"><?php echo $sMedia->linkRaw($sMedia->media()->displayTitle()); ?></span></h4>
+                <span class="original-title"><?php echo $sMedia->linkRaw($this->escapeHtml($sMedia->media()->displayTitle())); ?></span></h4>
                 <?php echo $sMedia->linkRaw($this->scripto()->translate($project->contentType(), 'Edit'), 'edit', [
                     'class' => 'edit-link',
                 ]); ?>
