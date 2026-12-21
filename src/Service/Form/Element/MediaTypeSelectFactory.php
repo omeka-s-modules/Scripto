@@ -16,8 +16,7 @@ class MediaTypeSelectFactory implements FactoryInterface
         WHERE media_type IS NOT NULL
         AND media_type != ""
         ORDER BY media_type';
-        $stmt = $connection->query($sql);
-        $result = $stmt->fetchAll(\PDO::FETCH_COLUMN);
+        $result = $connection->fetchFirstColumn($sql);
         $valueOptions = array_combine($result, $result);
         $element = new MediaTypeSelect;
         return $element->setValueOptions($valueOptions);

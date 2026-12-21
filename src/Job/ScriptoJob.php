@@ -26,9 +26,9 @@ abstract class ScriptoJob extends AbstractJob
         $conn = $em->getConnection();
         $stmt = $conn->prepare($query->getSQL());
         $stmt->bindValue(1, $project->getId());
-        $stmt->execute();
+        $result = $stmt->executeQuery();
         $results = [];
-        foreach ($stmt as $row) {
+        foreach ($result->iterateAssociative() as $row) {
             $results[$row['id_0']] = $row['id_1'];
         }
         return $results;
@@ -54,9 +54,9 @@ abstract class ScriptoJob extends AbstractJob
         $conn = $em->getConnection();
         $stmt = $conn->prepare($query->getSQL());
         $stmt->bindValue(1, $project->getId());
-        $stmt->execute();
+        $result = $stmt->executeQuery();
         $results = [];
-        foreach ($stmt as $row) {
+        foreach ($result->iterateAssociative() as $row) {
             $results[$row['id_0']] = $row['id_1'];
         }
         return $results;
