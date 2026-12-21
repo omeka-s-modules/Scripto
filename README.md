@@ -12,7 +12,7 @@ See the [user manual](https://omeka.org/s/docs/user-manual/modules/scripto/) for
 # Copyright
 
 Scripto is Copyright © 2020-present Corporation for Digital Scholarship, Vienna, Virginia, USA http://digitalscholar.org
-Copyright © 2018-2020 Roy Rosenzweig Center for History and New Meida, Fairfax, Virghinia, USA http://rrchnm.org
+Copyright © 2018-2020 Roy Rosenzweig Center for History and New Media, Fairfax, Virginia, USA http://rrchnm.org
 
 The Corporation for Digital Scholarship distributes the Omeka source code
 under the GNU General Public License, version 3 (GPLv3). The full text
