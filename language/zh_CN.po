@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-02 14:36-0400\n"
+"POT-Creation-Date: 2026-12-21 13:56-0500\n"
 "PO-Revision-Date: 2018-11-27 19:38+0000\n"
 "Last-Translator: Hong Zhang <zhangh@unlv.nevada.edu>, 2021\n"
 "Language-Team: Chinese (China) (https://app.transifex.com/omeka/teams/14184/zh_CN/)\n"
@@ -21,18 +21,18 @@ msgstr ""
 "Language: zh_CN\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: Module.php:436
+#: Module.php:437
 msgid "Cannot access Scripto. Missing MediaWiki API URL."
 msgstr "无法访问Scripto。缺失MediaWiki API URL。"
 
-#: Module.php:468
+#: Module.php:469
 #, php-format
 msgid ""
 "The MediaWiki user does not have the necessary permissions to create the "
 "page \"%s\""
 msgstr "MediaWiki用户没有必需的权限来创建页面“%s”"
 
-#: Module.php:474
+#: Module.php:475
 #, php-format
 msgid ""
 "The MediaWiki user does not have the necessary permissions to edit the page "

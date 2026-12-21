@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-02 14:36-0400\n"
+"POT-Creation-Date: 2026-12-21 13:56-0500\n"
 "PO-Revision-Date: 2018-11-27 19:38+0000\n"
 "Last-Translator: 2b019265641dfb6bf87696b9851ef6cd_2798cfc <e6832017c56bb8e26082a549400c6ce9_896430>, 2023\n"
 "Language-Team: Spanish (https://app.transifex.com/omeka/teams/14184/es/)\n"
@@ -23,13 +23,13 @@ msgstr ""
 "Language: es\n"
 "Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
-#: Module.php:436
+#: Module.php:437
 msgid "Cannot access Scripto. Missing MediaWiki API URL."
 msgstr ""
 "No se puede acceder a Scripto. Está ausente la dirección URL de la API de "
 "MediaWiki."
 
-#: Module.php:468
+#: Module.php:469
 #, php-format
 msgid ""
 "The MediaWiki user does not have the necessary permissions to create the "
@@ -38,7 +38,7 @@ msgstr ""
 "El usuario MediaWiki no tiene los permisos necesarios para crear la página "
 "\"%s\""
 
-#: Module.php:474
+#: Module.php:475
 #, php-format
 msgid ""
 "The MediaWiki user does not have the necessary permissions to edit the page "

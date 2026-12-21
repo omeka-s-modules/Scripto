@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-02 14:36-0400\n"
+"POT-Creation-Date: 2026-12-21 13:56-0500\n"
 "PO-Revision-Date: 2018-11-27 19:38+0000\n"
 "Last-Translator: Josip Ilic <josip.ilic@ericsson.com>, 2021\n"
 "Language-Team: Croatian (https://app.transifex.com/omeka/teams/14184/hr/)\n"
@@ -22,11 +22,11 @@ msgstr ""
 "Language: hr\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 
-#: Module.php:436
+#: Module.php:437
 msgid "Cannot access Scripto. Missing MediaWiki API URL."
 msgstr "Nije moguće pristupiti Scripto. Nedostaje URL MediaWiki API-a."
 
-#: Module.php:468
+#: Module.php:469
 #, php-format
 msgid ""
 "The MediaWiki user does not have the necessary permissions to create the "
@@ -35,7 +35,7 @@ msgstr ""
 "MediaWIki korisnik nema potrebne dozvole da bi mogao stvoriti stranicu "
 "\"%s\""
 
-#: Module.php:474
+#: Module.php:475
 #, php-format
 msgid ""
 "The MediaWiki user does not have the necessary permissions to edit the page "

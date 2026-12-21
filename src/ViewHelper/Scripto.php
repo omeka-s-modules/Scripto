@@ -586,7 +586,7 @@ HTML;
     {
         $view = $this->getView();
         // A project with no type set passes null, which PHP 8.5 deprecates as an array key.
-        $type = $type ?? '';
+        $type ??= '';
         if (isset($this->typeStringMap[$string][$type])) {
             $string = $this->typeStringMap[$string][$type];
         }

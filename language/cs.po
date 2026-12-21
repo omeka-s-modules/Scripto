@@ -1,0 +1,3273 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+# Translators:
+# Martin Slavík <martin.d.slavik@gmail.com>, 2026
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 13:56-0500\n"
+"PO-Revision-Date: 2018-11-27 19:38+0000\n"
+"Last-Translator: Martin Slavík <martin.d.slavik@gmail.com>, 2026\n"
+"Language-Team: Czech (https://app.transifex.com/omeka/teams/14184/cs/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: cs\n"
+"Plural-Forms: nplurals=4; plural=(n == 1 && n % 1 == 0) ? 0 : (n >= 2 && n <= 4 && n % 1 == 0) ? 1: (n % 1 != 0 ) ? 2 : 3;\n"
+
+#: Module.php:437
+msgid "Cannot access Scripto. Missing MediaWiki API URL."
+msgstr ""
+"Nelze získat přístup ke Scripto. Chybí adresa URL rozhraní API MediaWiki."
+
+#: Module.php:469
+#, php-format
+msgid ""
+"The MediaWiki user does not have the necessary permissions to create the "
+"page \"%s\""
+msgstr "Uživatel MediaWiki nemá potřebná oprávnění k vytvoření stránky „%s“"
+
+#: Module.php:475
+#, php-format
+msgid ""
+"The MediaWiki user does not have the necessary permissions to edit the page "
+"\"%s\""
+msgstr "Uživatel MediaWiki nemá potřebná oprávnění k úpravě stránky „%s“"
+
+#: src/Controller/Admin/ItemController.php:35
+msgid "Set an item set here."
+msgstr "Sadu položek nastavte zde."
+
+#: src/Controller/Admin/ItemController.php:46
+msgid "Set a property here."
+msgstr "Vlastnost nastavte zde."
+
+#: src/Controller/Admin/MediaController.php:165
+#: src/Controller/Admin/MediaController.php:260
+#, php-format
+msgid "Existing expiration time: %s"
+msgstr "Stávající doba vypršení: %s"
+
+#: src/Controller/Admin/ProjectController.php:158
+msgid "See this job for sync progress."
+msgstr "Průběh synchronizace můžete sledovat v této úloze."
+
+#: src/Controller/Admin/ProjectController.php:183
+msgid "See this job for import progress."
+msgstr "Průběh importu můžete sledovat v této úloze."
+
+#: src/Controller/Admin/ProjectController.php:208
+msgid "See this job for unimport progress."
+msgstr "Průběh rušení importu můžete sledovat v této úloze."
+
+#: src/ControllerPlugin/Scripto.php:150
+msgid "Successfully logged in to Scripto."
+msgstr "Přihlášení do Scripto proběhlo úspěšně."
+
+#: src/ControllerPlugin/Scripto.php:158
+msgid "Could not reach MediaWiki to log you in. Please try again in a moment."
+msgstr ""
+"Nepodařilo se spojit s MediaWiki pro přihlášení. Zkuste to prosím za chvíli "
+"znovu."
+
+#: src/ControllerPlugin/Scripto.php:184
+msgid "Successfully logged out of Scripto."
+msgstr "Odhlášení ze Scripto proběhlo úspěšně."
+
+#: src/ViewHelper/Scripto.php:111 view/scripto/admin/index/index.phtml:8
+#: view/scripto/admin/project/add.phtml:8
+#: view/scripto/admin/project/browse.phtml:8
+#: view/scripto/admin/user/browse.phtml:8
+msgid "Scripto"
+msgstr "Scripto"
+
+#: src/ViewHelper/Scripto.php:125 view/scripto/admin/project/browse.phtml:8
+#: view/scripto/public-app/project/browse.phtml:2
+msgid "Projects"
+msgstr "Projekty"
+
+#: src/ViewHelper/Scripto.php:227 src/ViewHelper/Scripto.php:282
+#, php-format
+msgid "Logged in to Scripto as %s"
+msgstr "Přihlášeno do Scripto jako %s"
+
+#: src/ViewHelper/Scripto.php:229 src/ViewHelper/Scripto.php:230
+#: src/ViewHelper/Scripto.php:283 view/scripto/admin/index/index.phtml:8
+msgid "Dashboard"
+msgstr "Nástěnka"
+
+#: src/ViewHelper/Scripto.php:232 src/ViewHelper/Scripto.php:233
+#: src/ViewHelper/Scripto.php:284
+#: view/scripto/admin/user/contributions.phtml:8
+msgid "Contributions"
+msgstr "Příspěvky"
+
+#: src/ViewHelper/Scripto.php:235 src/ViewHelper/Scripto.php:236
+#: src/ViewHelper/Scripto.php:285 view/scripto/admin/user/watchlist.phtml:9
+msgid "Watchlist"
+msgstr "Sledované stránky"
+
+#: src/ViewHelper/Scripto.php:248
+msgid "Log in to Scripto"
+msgstr "Přihlásit se do Scripto"
+
+#: src/ViewHelper/Scripto.php:359 src/ViewHelper/Scripto.php:360
+msgid "First page"
+msgstr "První stránka"
+
+#: src/ViewHelper/Scripto.php:365 src/ViewHelper/Scripto.php:366
+msgid "Next page"
+msgstr "Další stránka"
+
+#: src/ViewHelper/Scripto.php:394
+#, php-format
+msgid "%s of %s"
+msgstr "%s z %s"
+
+#: src/ViewHelper/Scripto.php:413 view/scripto/admin/media/show-talk.phtml:102
+#: view/scripto/admin/media/show.phtml:91
+msgid "Older revision"
+msgstr "Starší revize"
+
+#: src/ViewHelper/Scripto.php:416 view/scripto/admin/media/show-talk.phtml:107
+#: view/scripto/admin/media/show.phtml:96
+msgid "Newer revision"
+msgstr "Novější revize"
+
+#: src/ViewHelper/Scripto.php:430
+msgid "6 hours"
+msgstr "6 hodin"
+
+#: src/ViewHelper/Scripto.php:431
+msgid "12 hours"
+msgstr "12 hodin"
+
+#: src/ViewHelper/Scripto.php:432
+msgid "1 day"
+msgstr "1 den"
+
+#: src/ViewHelper/Scripto.php:433
+msgid "3 days"
+msgstr "3 dny"
+
+#: src/ViewHelper/Scripto.php:434
+msgid "7 days"
+msgstr "7 dní"
+
+#: src/ViewHelper/Scripto.php:435
+msgid "30 days"
+msgstr "30 dní"
+
+#: src/ViewHelper/Scripto.php:436
+msgid "90 days"
+msgstr "90 dní"
+
+#: src/ViewHelper/Scripto.php:453
+msgid "Period of time to display:"
+msgstr "Zobrazované časové období:"
+
+#: src/ViewHelper/Scripto.php:535
+msgid "Italic"
+msgstr "Kurzíva"
+
+#: src/ViewHelper/Scripto.php:536
+msgid "Bold"
+msgstr "Tučné"
+
+#: src/ViewHelper/Scripto.php:537
+msgid "Strike out"
+msgstr "Přeškrtnuté"
+
+#: src/ViewHelper/Scripto.php:538
+msgid "Underline"
+msgstr "Podtržené"
+
+#: src/ViewHelper/Scripto.php:539
+msgid "Blockquote"
+msgstr "Bloková citace"
+
+#: src/ViewHelper/Scripto.php:540
+msgid "Hidden comment"
+msgstr "Skrytý komentář"
+
+#: src/ViewHelper/Scripto.php:541
+msgid "Level 1 heading"
+msgstr "Nadpis 1. úrovně"
+
+#: src/ViewHelper/Scripto.php:542
+msgid "Level 2 heading"
+msgstr "Nadpis 2. úrovně"
+
+#: src/ViewHelper/Scripto.php:543
+msgid "Level 3 heading"
+msgstr "Nadpis 3. úrovně"
+
+#: src/ViewHelper/Scripto.php:544
+msgid "Level 4 heading"
+msgstr "Nadpis 4. úrovně"
+
+#: src/ViewHelper/Scripto.php:545
+msgid "Level 5 heading"
+msgstr "Nadpis 5. úrovně"
+
+#: src/ViewHelper/Scripto.php:546
+msgid "Preformatted"
+msgstr "Předformátovaný text"
+
+#: src/ViewHelper/Scripto.php:547
+msgid "Horizontal rule"
+msgstr "Vodorovná čára"
+
+#: src/ViewHelper/Scripto.php:549
+msgid "Signature"
+msgstr "Podpis"
+
+#: src/ViewHelper/Scripto.php:550
+msgid "Strikethrough"
+msgstr "Přeškrtnutí"
+
+#: src/ViewHelper/Scripto.php:551
+msgid "Unordered list"
+msgstr "Nečíslovaný seznam"
+
+#: src/ViewHelper/Scripto.php:552
+msgid "Ordered list"
+msgstr "Číslovaný seznam"
+
+#: src/ViewHelper/Scripto.php:572
+msgid "Select one"
+msgstr "Vyberte jednu možnost"
+
+#: view/common/block-layout/scripto-block-form.phtml:2
+msgid "Add a link to this Scripto project:"
+msgstr "Přidat odkaz na tento projekt Scripto:"
+
+#: view/common/block-layout/scripto-block-form.phtml:5
+#: view/scripto/admin/project/browse.phtml:113
+msgid "No Scripto projects found."
+msgstr "Nebyly nalezeny žádné projekty Scripto."
+
+#: view/common/block-layout/scripto-block.phtml:15
+msgid "The Scripto project is not found."
+msgstr "Projekt Scripto nebyl nalezen."
+
+#: view/common/media-head.phtml:5
+msgid "Browse revision history"
+msgstr "Procházet historii revizí"
+
+#: view/common/media-head.phtml:7 view/scripto/admin/media/show.phtml:24
+msgid "View notes"
+msgstr "Zobrazit poznámky"
+
+#: view/common/media-viewer.phtml:7
+msgid "Zoom in"
+msgstr "Přiblížit"
+
+#: view/common/media-viewer.phtml:8
+msgid "Zoom out"
+msgstr "Oddálit"
+
+#: view/common/media-viewer.phtml:9
+msgid "Rotate right"
+msgstr "Otočit doprava"
+
+#: view/common/media-viewer.phtml:10
+msgid "Rotate left"
+msgstr "Otočit doleva"
+
+#: view/layout/layout-scripto-public-app.phtml:30
+msgid "Toggle menu"
+msgstr "Přepnout nabídku"
+
+#: view/layout/layout-scripto-public-app.phtml:40
+#: view/scripto/public-app/index/create-account.phtml:2
+msgid "Create account"
+msgstr "Vytvořit účet"
+
+#: view/layout/layout-scripto-public-app.phtml:47
+#: view/scripto/public-app/project/guidelines.phtml:2
+msgid "Project guidelines"
+msgstr "Pokyny projektu"
+
+#: view/layout/layout-scripto-public-app.phtml:53
+#, php-format
+msgid "Search %s"
+msgstr "Hledat v: %s"
+
+#: view/layout/layout-scripto-public-app.phtml:66
+msgid "Content"
+msgstr "Obsah"
+
+#: view/layout/layout-scripto-public-app.phtml:87
+msgid "Back to top"
+msgstr "Zpět nahoru"
+
+#: view/scripto/admin/imported-scripto-item.phtml:8
+#: view/scripto/admin/imported-scripto-media.phtml:8
+#: view/scripto/admin/project/show-details.phtml:14
+#: view/scripto/admin/project/show-details.phtml:31
+msgid "Not set"
+msgstr "Nenastaveno"
+
+#: view/scripto/admin/index/index.phtml:12
+#: view/scripto/admin/item/browse.phtml:15
+msgid "Actions"
+msgstr "Akce"
+
+#: view/scripto/admin/index/index.phtml:14
+msgid "Browse projects"
+msgstr "Procházet projekty"
+
+#: view/scripto/admin/index/index.phtml:16
+#: view/scripto/admin/project/browse.phtml:14
+msgid "Add new project"
+msgstr "Přidat nový projekt"
+
+#: view/scripto/admin/index/index.phtml:18
+msgid "Browse users"
+msgstr "Procházet uživatele"
+
+#: view/scripto/admin/index/index.phtml:28
+msgid "Projects you own"
+msgstr "Projekty, které vlastníte"
+
+#: view/scripto/admin/index/index.phtml:28
+#: view/scripto/admin/index/index.phtml:56
+msgid "View all projects"
+msgstr "Zobrazit všechny projekty"
+
+#: view/scripto/admin/index/index.phtml:42
+#, php-format
+msgid "You do not own any projects. %s"
+msgstr "Nevlastníte žádné projekty. %s"
+
+#: view/scripto/admin/index/index.phtml:46
+msgid "Add a project here."
+msgstr "Projekt přidejte zde."
+
+#: view/scripto/admin/index/index.phtml:50
+msgid "You do not own any projects."
+msgstr "Nevlastníte žádné projekty."
+
+#: view/scripto/admin/index/index.phtml:56
+msgid "Projects you review"
+msgstr "Projekty, které kontrolujete"
+
+#: view/scripto/admin/index/index.phtml:68
+msgid "You are not reviewing any projects."
+msgstr "Nekontrolujete žádné projekty."
+
+#: view/scripto/admin/index/index.phtml:74
+#: view/scripto/public-app/index/index.phtml:3
+msgid "Your recent contributions"
+msgstr "Vaše nedávné příspěvky"
+
+#: view/scripto/admin/index/index.phtml:76
+#: view/scripto/public-app/index/index.phtml:5
+msgid "View your contributions"
+msgstr "Zobrazit vaše příspěvky"
+
+#: view/scripto/admin/index/index.phtml:112
+#: view/scripto/admin/index/index.phtml:122
+#: view/scripto/admin/index/index.phtml:199
+#: view/scripto/admin/index/index.phtml:209
+#: view/scripto/admin/user/contributions.phtml:66
+#: view/scripto/admin/user/contributions.phtml:76
+#: view/scripto/admin/user/watchlist.phtml:75
+#: view/scripto/admin/user/watchlist.phtml:85
+#: view/scripto/public-app/index/index.phtml:43
+#: view/scripto/public-app/index/index.phtml:55
+#: view/scripto/public-app/index/index.phtml:138
+#: view/scripto/public-app/index/index.phtml:150
+#: view/scripto/public-app/user/contributions.phtml:56
+#: view/scripto/public-app/user/contributions.phtml:68
+#: view/scripto/public-app/user/watchlist.phtml:65
+#: view/scripto/public-app/user/watchlist.phtml:77
+msgid "diff"
+msgstr "rozdíl"
+
+#: view/scripto/admin/index/index.phtml:123
+#: view/scripto/admin/index/index.phtml:210
+#: view/scripto/admin/user/contributions.phtml:77
+#: view/scripto/admin/user/watchlist.phtml:86
+#: view/scripto/public-app/index/index.phtml:56
+#: view/scripto/public-app/index/index.phtml:151
+#: view/scripto/public-app/user/contributions.phtml:69
+#: view/scripto/public-app/user/watchlist.phtml:78
+msgid "hist"
+msgstr "historie"
+
+#: view/scripto/admin/index/index.phtml:151
+#: view/scripto/public-app/index/index.phtml:88
+msgid "No contributions found."
+msgstr "Nebyly nalezeny žádné příspěvky."
+
+#: view/scripto/admin/index/index.phtml:153
+#: view/scripto/public-app/index/index.phtml:90
+msgid "No contributions found. Do you need to log in to Scripto?"
+msgstr ""
+"Nebyly nalezeny žádné příspěvky. Nepotřebujete se přihlásit do Scripto?"
+
+#: view/scripto/admin/index/index.phtml:160
+#: view/scripto/public-app/index/index.phtml:97
+msgid "Your recent watchlist"
+msgstr "Vaše nedávné sledované stránky"
+
+#: view/scripto/admin/index/index.phtml:162
+#: view/scripto/public-app/index/index.phtml:99
+msgid "View your watchlist"
+msgstr "Zobrazit vaše sledované stránky"
+
+#: view/scripto/admin/index/index.phtml:238
+#: view/scripto/public-app/index/index.phtml:183
+msgid "No watchlist found."
+msgstr "Seznam sledovaných stránek nebyl nalezen."
+
+#: view/scripto/admin/index/index.phtml:240
+#: view/scripto/public-app/index/index.phtml:185
+msgid "No watchlist found. Do you need to log in to Scripto?"
+msgstr ""
+"Seznam sledovaných stránek nebyl nalezen. Nepotřebujete se přihlásit do "
+"Scripto?"
+
+#: view/scripto/admin/item/browse.phtml:8
+#: view/scripto/admin/project/edit.phtml:8
+msgid "Scripto: Project"
+msgstr "Scripto: Projekt"
+
+#: view/scripto/admin/item/browse.phtml:17
+msgid "Edit project"
+msgstr "Upravit projekt"
+
+#: view/scripto/admin/item/browse.phtml:18
+#: view/scripto/admin/item/browse.phtml:134
+msgid "Sync project"
+msgstr "Synchronizovat projekt"
+
+#: view/scripto/admin/item/browse.phtml:19
+#: view/scripto/admin/item/browse.phtml:147
+msgid "Import content"
+msgstr "Importovat obsah"
+
+#: view/scripto/admin/item/browse.phtml:20
+#: view/scripto/admin/item/browse.phtml:164
+msgid "Unimport content"
+msgstr "Zrušit import obsahu"
+
+#: view/scripto/admin/item/browse.phtml:39
+#: view/scripto/admin/item/browse.phtml:77
+#: view/scripto/admin/item/show-details.phtml:15
+msgid "Date synced"
+msgstr "Datum synchronizace"
+
+#: view/scripto/admin/item/browse.phtml:43
+#: view/scripto/admin/item/browse.phtml:78
+#: view/scripto/admin/media/browse.phtml:34
+#: view/scripto/admin/media/browse.phtml:114
+#: view/scripto/public-app/media/browse.phtml:27
+msgid "Last edited"
+msgstr "Naposledy upraveno"
+
+#: view/scripto/admin/item/browse.phtml:49
+#: view/scripto/admin/media/browse.phtml:64
+#: view/scripto/public-app/item/browse.phtml:15
+#: view/scripto/public-app/media/browse.phtml:60
+msgid "Is approved"
+msgstr "Je schváleno"
+
+#: view/scripto/admin/item/browse.phtml:53
+#: view/scripto/admin/media/browse.phtml:68
+#: view/scripto/public-app/item/browse.phtml:19
+#: view/scripto/public-app/media/browse.phtml:64
+msgid "Is not approved"
+msgstr "Není schváleno"
+
+#: view/scripto/admin/item/browse.phtml:57
+#: view/scripto/public-app/item/browse.phtml:5
+msgid "Is in progress"
+msgstr "Je rozpracováno"
+
+#: view/scripto/admin/item/browse.phtml:61
+#: view/scripto/public-app/item/browse.phtml:9
+msgid "Is new"
+msgstr "Je nové"
+
+#: view/scripto/admin/item/browse.phtml:65
+#: view/scripto/admin/media/browse.phtml:76
+msgid "Is edited after imported"
+msgstr "Upraveno po importu"
+
+#: view/scripto/admin/item/browse.phtml:115
+msgid ""
+"Do you need to sync the project? If you have recently synced, the sync job "
+"has likely not finished."
+msgstr ""
+"Nepotřebujete projekt synchronizovat? Pokud jste synchronizaci spustili "
+"nedávno, úloha pravděpodobně ještě nedoběhla."
+
+#: view/scripto/admin/item/browse.phtml:136
+msgid "This project has no item set. Set an item set to enable syncing."
+msgstr ""
+"Tento projekt nemá nastavenou sadu položek. Pro povolení synchronizace sadu "
+"položek nastavte."
+
+#: view/scripto/admin/item/browse.phtml:138
+msgid ""
+"Synchronize this project with the configured item set. Once synchronized, "
+"this project will contain every item in the item set. You should synchronize"
+" periodically: any time the configured media types have changed, when items "
+"are added or removed from the item set, and when item media have been added,"
+" removed, or reordered."
+msgstr ""
+"Synchronizuje tento projekt s nastavenou sadou položek. Po synchronizaci "
+"bude projekt obsahovat každou položku ze sady položek. Synchronizaci "
+"provádějte pravidelně: kdykoli se změní nastavené typy médií, při přidání "
+"nebo odebrání položek ze sady položek a při přidání, odebrání nebo změně "
+"pořadí médií u položek."
+
+#: view/scripto/admin/item/browse.phtml:149
+msgid "This project has no property. Set a property to enable importing."
+msgstr ""
+"Tento projekt nemá nastavenou vlastnost. Pro povolení importu vlastnost "
+"nastavte."
+
+#: view/scripto/admin/item/browse.phtml:151
+msgid ""
+"Import project content into Omeka. Scripto stores content in a wiki before "
+"it is imported. Importing will copy approved content from the wiki into "
+"Omeka so that it can be viewed and searched."
+msgstr ""
+"Importuje obsah projektu do systému Omeka. Scripto před importem uchovává "
+"obsah ve wiki. Import zkopíruje schválený obsah z wiki do systému Omeka, aby"
+" jej bylo možné zobrazovat a prohledávat."
+
+#: view/scripto/admin/item/browse.phtml:153
+#, php-format
+msgid ""
+"%s: All existing values matching the configured import target, property, and"
+" language tag will be overwritten or deleted."
+msgstr ""
+"%s: Všechny stávající hodnoty odpovídající nastavenému cíli importu, "
+"vlastnosti a jazykové značce budou přepsány nebo smazány."
+
+#: view/scripto/admin/item/browse.phtml:166
+msgid "This project has no property. Set a property to enable unimporting."
+msgstr ""
+"Tento projekt nemá nastavenou vlastnost. Pro povolení zrušení importu "
+"vlastnost nastavte."
+
+#: view/scripto/admin/item/browse.phtml:168
+msgid "Unimport project content from Omeka."
+msgstr "Zruší import obsahu projektu ze systému Omeka."
+
+#: view/scripto/admin/item/browse.phtml:170
+#, php-format
+msgid ""
+"%s: All existing values matching the configured import target, property, and"
+" language tag will be deleted."
+msgstr ""
+"%s: Všechny stávající hodnoty odpovídající nastavenému cíli importu, "
+"vlastnosti a jazykové značce budou smazány."
+
+#: view/scripto/admin/item/show-details.phtml:52
+#: view/scripto/admin/media/show-details.phtml:84
+msgid "Omeka item"
+msgstr "Položka Omeka"
+
+#: view/scripto/admin/item/show-details.phtml:58
+#: view/scripto/admin/media/show-details.phtml:90
+#: view/scripto/admin/project/show-details.phtml:9
+msgid "No description"
+msgstr "Bez popisu"
+
+#: view/scripto/admin/media/browse.phtml:16
+msgid "Omeka item metadata"
+msgstr "Metadata položky Omeka"
+
+#: view/scripto/admin/media/browse.phtml:30
+#: view/scripto/admin/media/show-details.phtml:33
+#: view/scripto/admin/project/browse.phtml:36
+#: view/scripto/admin/project/browse.phtml:56
+#: view/scripto/admin/project/show-details.phtml:85
+msgid "Last synced"
+msgstr "Naposledy synchronizováno"
+
+#: view/scripto/admin/media/browse.phtml:38
+#: view/scripto/admin/media/show-details.phtml:47
+#: view/scripto/public-app/media/browse.phtml:31
+msgid "Last completed"
+msgstr "Naposledy dokončeno"
+
+#: view/scripto/admin/media/browse.phtml:42
+#: view/scripto/admin/media/show-details.phtml:59
+#: view/scripto/public-app/media/browse.phtml:35
+msgid "Last approved"
+msgstr "Naposledy schváleno"
+
+#: view/scripto/admin/media/browse.phtml:48
+#: view/scripto/public-app/media/browse.phtml:44
+msgid "Is edited"
+msgstr "Je upraveno"
+
+#: view/scripto/admin/media/browse.phtml:52
+#: view/scripto/public-app/media/browse.phtml:48
+msgid "Is not edited"
+msgstr "Není upraveno"
+
+#: view/scripto/admin/media/browse.phtml:56
+#: view/scripto/public-app/media/browse.phtml:52
+msgid "Is completed"
+msgstr "Je dokončeno"
+
+#: view/scripto/admin/media/browse.phtml:60
+#: view/scripto/public-app/media/browse.phtml:56
+msgid "Is not completed"
+msgstr "Není dokončeno"
+
+#: view/scripto/admin/media/browse.phtml:72
+msgid "Is edited after approved"
+msgstr "Upraveno po schválení"
+
+#: view/scripto/admin/media/browse.phtml:80
+msgid "Is synced after imported"
+msgstr "Synchronizováno po importu"
+
+#: view/scripto/admin/media/browse.phtml:116
+#: view/scripto/admin/media/show-details.phtml:20
+#: view/scripto/admin/media/show-talk.phtml:147
+#: view/scripto/admin/media/show.phtml:235
+msgid "Edit protection"
+msgstr "Ochrana proti úpravám"
+
+#: view/scripto/admin/media/browse.phtml:156
+msgid "Do you need to sync the project?"
+msgstr "Nepotřebujete projekt synchronizovat?"
+
+#: view/scripto/admin/media/browse.phtml:178
+msgid "The Omeka item has no metadata."
+msgstr "Položka Omeka nemá žádná metadata."
+
+#: view/scripto/admin/media/show-details.phtml:24
+#, php-format
+msgid "%s; expiring %s"
+msgstr "%s; vyprší %s"
+
+#: view/scripto/admin/media/show-details.phtml:28
+msgid "never"
+msgstr "nikdy"
+
+#: view/scripto/admin/media/show-details.phtml:56
+#: view/scripto/admin/media/show.phtml:176
+msgid "Not completed"
+msgstr "Nedokončeno"
+
+#: view/scripto/admin/media/show-details.phtml:72
+#: view/scripto/admin/media/show.phtml:222
+msgid "Not approved"
+msgstr "Neschváleno"
+
+#: view/scripto/admin/media/show-details.phtml:75
+msgid "MediaWiki page"
+msgstr "Stránka MediaWiki"
+
+#: view/scripto/admin/media/show-details.phtml:80
+msgid "Omeka media"
+msgstr "Médium Omeka"
+
+#: view/scripto/admin/media/show-talk.phtml:11
+msgid "Notes"
+msgstr "Poznámky"
+
+#: view/scripto/admin/media/show-talk.phtml:23
+#: view/scripto/admin/media/show.phtml:23
+msgid "Revision history"
+msgstr "Historie revizí"
+
+#: view/scripto/admin/media/show-talk.phtml:31
+#: view/scripto/admin/media/show-talk.phtml:50
+#: view/scripto/admin/media/show.phtml:32
+#: view/scripto/admin/media/show.phtml:55
+#: view/scripto/public-app/revision/show-talk.phtml:14
+#: view/scripto/public-app/revision/show-talk.phtml:15
+#: view/scripto/public-app/revision/show.phtml:14
+#: view/scripto/public-app/revision/show.phtml:15
+msgid "Wikitext"
+msgstr "Wikitext"
+
+#: view/scripto/admin/media/show-talk.phtml:33
+#: view/scripto/admin/media/show.phtml:34
+msgid "Omeka media metadata"
+msgstr "Metadata média Omeka"
+
+#: view/scripto/admin/media/show-talk.phtml:62
+#: view/scripto/public-app/media/show-talk.phtml:37
+msgid "No notes yet."
+msgstr "Zatím žádné poznámky."
+
+#: view/scripto/admin/media/show-talk.phtml:64
+#: view/scripto/public-app/media/show-talk.phtml:41
+msgid "Browse notes history"
+msgstr "Procházet historii poznámek"
+
+#: view/scripto/admin/media/show-talk.phtml:91
+#: view/scripto/admin/media/show.phtml:80
+msgid "The Omeka media has no metadata."
+msgstr "Médium Omeka nemá žádná metadata."
+
+#: view/scripto/admin/media/show-talk.phtml:112
+#: view/scripto/admin/media/show.phtml:101
+msgid "Latest revision"
+msgstr "Nejnovější revize"
+
+#: view/scripto/admin/media/show-talk.phtml:117
+#: view/scripto/admin/media/show.phtml:106
+msgid "This revision"
+msgstr "Tato revize"
+
+#: view/scripto/admin/media/show-talk.phtml:121
+#: view/scripto/admin/media/show.phtml:110
+#: view/scripto/admin/media/show.phtml:140
+#: view/scripto/admin/media/show.phtml:186
+#, php-format
+msgid "%s: %s by %s"
+msgstr "%s: %s (autor: %s)"
+
+#: view/scripto/admin/media/show-talk.phtml:123
+#: view/scripto/admin/media/show.phtml:112
+msgid "Latest"
+msgstr "Nejnovější"
+
+#: view/scripto/admin/media/show-talk.phtml:124
+#: view/scripto/admin/media/show.phtml:113
+msgid "Out-of-date"
+msgstr "Zastaralá"
+
+#: view/scripto/admin/media/show-talk.phtml:135
+#: view/scripto/admin/media/show.phtml:124
+msgid "Revert to this revision."
+msgstr "Vrátit se k této revizi."
+
+#: view/scripto/admin/media/show-talk.phtml:140
+#: view/scripto/admin/media/show.phtml:129
+msgid "There are no revisions."
+msgstr "Nejsou k dispozici žádné revize."
+
+#: view/scripto/admin/media/show-talk.phtml:162
+#: view/scripto/admin/media/show.phtml:252
+msgid "Revert to this revision"
+msgstr "Vrátit se k této revizi"
+
+#: view/scripto/admin/media/show-talk.phtml:164
+#: view/scripto/admin/media/show.phtml:254
+#, php-format
+msgid ""
+"%s: You are reverting to an out-of-date revision. Any changes made since "
+"this revision will be lost, including changes that may be constructive. Note"
+" that this revert will not affect which revisions are marked as completed or"
+" approved."
+msgstr ""
+"%s: Vracíte se k zastaralé revizi. Všechny změny provedené od této revize "
+"budou ztraceny, včetně případných přínosných úprav. Upozorňujeme, že toto "
+"vrácení neovlivní, které revize jsou označeny jako dokončené nebo schválené."
+
+#: view/scripto/admin/media/show-talk.phtml:168
+#: view/scripto/admin/media/show.phtml:258
+msgid "Verify changes before confirming this reversion."
+msgstr "Před potvrzením vrácení zkontrolujte změny."
+
+#: view/scripto/admin/media/show.phtml:40
+#: view/scripto/public-app/media/edit.phtml:29
+msgid "Go full screen"
+msgstr "Zobrazit na celou obrazovku"
+
+#: view/scripto/admin/media/show.phtml:40
+#: view/scripto/public-app/media/edit.phtml:29
+msgid "Exit full screen"
+msgstr "Ukončit režim celé obrazovky"
+
+#: view/scripto/admin/media/show.phtml:43
+#: view/scripto/public-app/media/edit.phtml:32
+msgid "Horizontal view"
+msgstr "Horizontální zobrazení"
+
+#: view/scripto/admin/media/show.phtml:44
+#: view/scripto/public-app/media/edit.phtml:33
+msgid "Vertical view"
+msgstr "Vertikální zobrazení"
+
+#: view/scripto/admin/media/show.phtml:136
+msgid "Review status"
+msgstr "Stav kontroly"
+
+#: view/scripto/admin/media/show.phtml:152
+msgid "This revision marked as complete."
+msgstr "Tato revize je označena jako dokončená."
+
+#: view/scripto/admin/media/show.phtml:160
+#, php-format
+msgid "Another revision marked as complete. [%s]"
+msgstr "Jako dokončená je označena jiná revize. [%s]"
+
+#: view/scripto/admin/media/show.phtml:161
+#: view/scripto/admin/media/show.phtml:207
+msgid "view revision"
+msgstr "zobrazit revizi"
+
+#: view/scripto/admin/media/show.phtml:178
+#: view/scripto/public-app/media/edit.phtml:20
+msgid "Mark this revision as complete"
+msgstr "Označit tuto revizi jako dokončenou"
+
+#: view/scripto/admin/media/show.phtml:187
+msgid "Approved"
+msgstr "Schváleno"
+
+#: view/scripto/admin/media/show.phtml:198
+#: view/scripto/admin/revision/compare.phtml:46
+#: view/scripto/public-app/revision/compare.phtml:41
+msgid "This revision marked as approved."
+msgstr "Tato revize je označena jako schválená."
+
+#: view/scripto/admin/media/show.phtml:206
+#, php-format
+msgid "Another revision marked as approved. [%s]"
+msgstr "Jako schválená je označena jiná revize. [%s]"
+
+#: view/scripto/admin/media/show.phtml:224
+msgid "Mark this revision as approved"
+msgstr "Označit tuto revizi jako schválenou"
+
+#: view/scripto/admin/project/add.phtml:8
+msgid "New project"
+msgstr "Nový projekt"
+
+#: view/scripto/admin/project/add.phtml:11
+#: view/scripto/admin/project/edit.phtml:11
+msgid "Configuration"
+msgstr "Nastavení"
+
+#: view/scripto/admin/project/add.phtml:12
+#: view/scripto/admin/project/edit.phtml:12
+msgid "Reviewers"
+msgstr "Kontroloři"
+
+#: view/scripto/admin/project/browse.phtml:32
+#: view/scripto/admin/project/browse.phtml:55
+#: view/scripto/admin/project/show-details.phtml:81
+#: view/scripto/admin/user/browse.phtml:24
+msgid "Date created"
+msgstr "Datum vytvoření"
+
+#: view/scripto/admin/project/browse.phtml:40
+#: view/scripto/admin/project/browse.phtml:57
+#: view/scripto/admin/project/show-details.phtml:90
+msgid "Last imported"
+msgstr "Naposledy importováno"
+
+#: view/scripto/admin/project/browse.phtml:109
+#, php-format
+msgid "No Scripto projects found. %s"
+msgstr "Nebyly nalezeny žádné projekty Scripto. %s"
+
+#: view/scripto/admin/project/browse.phtml:110
+msgid "Add a new project."
+msgstr "Přidejte nový projekt."
+
+#: view/scripto/admin/project/reviewers-form.phtml:12
+msgid "Click on a user to add them to the project."
+msgstr "Kliknutím na uživatele jej přidáte do projektu."
+
+#: view/scripto/admin/project/show-details.phtml:1
+msgid "Project metadata"
+msgstr "Metadata projektu"
+
+#: view/scripto/admin/project/show-details.phtml:17
+msgid "Media types"
+msgstr "Typy médií"
+
+#: view/scripto/admin/project/show-details.phtml:34
+msgid "Language tag"
+msgstr "Jazyková značka"
+
+#: view/scripto/admin/project/show-details.phtml:38
+msgid "Import target"
+msgstr "Cíl importu"
+
+#: view/scripto/admin/project/show-details.phtml:45
+msgid "Item and media"
+msgstr "Položka i médium"
+
+#: view/scripto/admin/project/show-details.phtml:50
+msgid "Browse layout"
+msgstr "Rozvržení procházení"
+
+#: view/scripto/admin/project/show-details.phtml:53
+#: view/scripto/public-app/item/browse.phtml:36
+#: view/scripto/public-app/media/browse.phtml:15
+msgid "List"
+msgstr "Seznam"
+
+#: view/scripto/admin/project/show-details.phtml:60
+msgid "Item type"
+msgstr "Typ položky"
+
+#: view/scripto/admin/project/show-details.phtml:68
+msgid "Content type"
+msgstr "Typ obsahu"
+
+#: view/scripto/admin/project/show-details.phtml:87
+msgid "Not synced"
+msgstr "Nesynchronizováno"
+
+#: view/scripto/admin/project/show-details.phtml:92
+msgid "Not imported"
+msgstr "Neimportováno"
+
+#: view/scripto/admin/revision/browse-talk.phtml:9
+#: view/scripto/admin/revision/browse.phtml:9
+msgid "Revisions"
+msgstr "Revize"
+
+#: view/scripto/admin/revision/browse-talk.phtml:18
+#: view/scripto/admin/revision/browse.phtml:18
+#: view/scripto/public-app/revision/browse-talk.phtml:11
+#: view/scripto/public-app/revision/browse.phtml:11
+msgid "Compare selected"
+msgstr "Porovnat vybrané"
+
+#: view/scripto/admin/revision/browse-talk.phtml:25
+#: view/scripto/admin/revision/browse.phtml:25
+#: view/scripto/public-app/revision/browse-talk.phtml:18
+#: view/scripto/public-app/revision/browse.phtml:17
+msgid "Compare"
+msgstr "Porovnat"
+
+#: view/scripto/admin/revision/browse-talk.phtml:43
+#: view/scripto/admin/revision/browse-talk.phtml:44
+#: view/scripto/admin/revision/browse.phtml:43
+#: view/scripto/admin/revision/browse.phtml:44
+#: view/scripto/public-app/revision/browse-talk.phtml:36
+#: view/scripto/public-app/revision/browse-talk.phtml:37
+#: view/scripto/public-app/revision/browse.phtml:35
+#: view/scripto/public-app/revision/browse.phtml:36
+msgid "cur"
+msgstr "aktuál"
+
+#: view/scripto/admin/revision/browse-talk.phtml:46
+#: view/scripto/admin/revision/browse-talk.phtml:47
+#: view/scripto/admin/revision/browse.phtml:46
+#: view/scripto/admin/revision/browse.phtml:47
+#: view/scripto/public-app/revision/browse-talk.phtml:39
+#: view/scripto/public-app/revision/browse-talk.phtml:40
+#: view/scripto/public-app/revision/browse.phtml:38
+#: view/scripto/public-app/revision/browse.phtml:39
+msgid "prev"
+msgstr "předchozí"
+
+#: view/scripto/admin/revision/browse-talk.phtml:52
+#: view/scripto/admin/revision/browse.phtml:52
+#: view/scripto/public-app/revision/browse-talk.phtml:45
+#: view/scripto/public-app/revision/browse.phtml:44
+msgid "From revision"
+msgstr "Od revize"
+
+#: view/scripto/admin/revision/browse-talk.phtml:58
+#: view/scripto/admin/revision/browse.phtml:58
+#: view/scripto/public-app/revision/browse-talk.phtml:51
+#: view/scripto/public-app/revision/browse.phtml:50
+msgid "To revision"
+msgstr "K revizi"
+
+#: view/scripto/admin/revision/browse-talk.phtml:79
+#: view/scripto/admin/revision/browse.phtml:79
+#: view/scripto/admin/user/contributions.phtml:99
+#: view/scripto/admin/user/watchlist.phtml:98
+#: view/scripto/public-app/revision/browse-talk.phtml:72
+#: view/scripto/public-app/revision/browse.phtml:71
+#: view/scripto/public-app/user/contributions.phtml:93
+#: view/scripto/public-app/user/watchlist.phtml:92
+#, php-format
+msgid "%s bytes (%s)"
+msgstr "%s B (%s)"
+
+#: view/scripto/admin/revision/compare-talk.phtml:6
+#: view/scripto/admin/revision/compare.phtml:6
+msgid "Compare revisions"
+msgstr "Porovnat revize"
+
+#: view/scripto/admin/revision/compare-talk.phtml:24
+#: view/scripto/admin/revision/compare-talk.phtml:34
+#: view/scripto/admin/revision/compare.phtml:24
+#: view/scripto/admin/revision/compare.phtml:34
+#: view/scripto/public-app/revision/compare-talk.phtml:19
+#: view/scripto/public-app/revision/compare-talk.phtml:29
+#: view/scripto/public-app/revision/compare.phtml:19
+#: view/scripto/public-app/revision/compare.phtml:29
+#, php-format
+msgid "Revision as of %s"
+msgstr "Revize z %s"
+
+#: view/scripto/admin/revision/compare-talk.phtml:49
+#: view/scripto/admin/revision/compare.phtml:69
+#: view/scripto/public-app/revision/compare-talk.phtml:44
+#: view/scripto/public-app/revision/compare.phtml:64
+msgid "(No difference)"
+msgstr "(Bez rozdílu)"
+
+#: view/scripto/admin/revision/compare.phtml:45
+#: view/scripto/public-app/revision/compare.phtml:40
+msgid "This revision marked as completed."
+msgstr "Tato revize je označena jako dokončená."
+
+#: view/scripto/admin/user/browse.phtml:22
+msgid "MediaWiki groups"
+msgstr "Skupiny MediaWiki"
+
+#: view/scripto/admin/user/browse.phtml:23
+msgid "Edit count"
+msgstr "Počet úprav"
+
+#: view/scripto/admin/user/contributions.phtml:8
+#: view/scripto/admin/user/watchlist.phtml:9
+msgid "Scripto: User"
+msgstr "Scripto: Uživatel"
+
+#: view/scripto/admin/user/contributions.phtml:23
+#: view/scripto/admin/user/watchlist.phtml:29
+#: view/scripto/public-app/user/contributions.phtml:11
+#: view/scripto/public-app/user/watchlist.phtml:17
+msgid "Revision"
+msgstr "Revize"
+
+#: view/scripto/admin/user/contributions.phtml:25
+#: view/scripto/admin/user/watchlist.phtml:25
+#: view/scripto/public-app/user/contributions.phtml:13
+#: view/scripto/public-app/user/watchlist.phtml:13
+msgid "Media #"
+msgstr "Médium #"
+
+#: view/scripto/admin/user/contributions.phtml:38
+#: view/scripto/public-app/user/contributions.phtml:26
+msgid "new"
+msgstr "nová"
+
+#: view/scripto/admin/user/contributions.phtml:39
+#: view/scripto/public-app/user/contributions.phtml:27
+msgid "current"
+msgstr "aktuální"
+
+#: view/scripto/admin/user/contributions.phtml:93
+#: view/scripto/admin/user/contributions.phtml:95
+#: view/scripto/admin/user/contributions.phtml:97
+#: view/scripto/admin/user/watchlist.phtml:52
+#: view/scripto/admin/user/watchlist.phtml:56
+#: view/scripto/public-app/user/contributions.phtml:87
+#: view/scripto/public-app/user/contributions.phtml:89
+#: view/scripto/public-app/user/contributions.phtml:91
+#: view/scripto/public-app/user/watchlist.phtml:40
+#: view/scripto/public-app/user/watchlist.phtml:42
+#: view/scripto/public-app/user/watchlist.phtml:44
+msgid "n/a"
+msgstr "neuvedeno"
+
+#: view/scripto/admin/user/contributions.phtml:116
+msgid "No user contributions found."
+msgstr "Nebyly nalezeny žádné příspěvky uživatele."
+
+#: view/scripto/admin/user/watchlist.phtml:116
+msgid "No watchlist pages found."
+msgstr "Nebyly nalezeny žádné sledované stránky."
+
+#: view/scripto/public-app/media/browse.phtml:70
+msgid "Show original titles"
+msgstr "Zobrazit původní názvy"
+
+#: view/scripto/public-app/media/edit-talk.phtml:7
+#: view/scripto/public-app/media/edit.phtml:7
+#: view/scripto/public-app/media/show-talk.phtml:7
+#: view/scripto/public-app/media/show.phtml:6
+#, php-format
+msgid "Original title: %s"
+msgstr "Původní název: %s"
+
+#: view/scripto/public-app/media/edit-talk.phtml:41
+#, php-format
+msgid ""
+"Notes are a workspace where project participants can keep ideas and "
+"observations regarding the %s of the %s. When contributing to the notes, it "
+"is encouraged to include the user and timestamp."
+msgstr ""
+"Poznámky slouží jako pracovní prostor, kde mohou účastníci projektu "
+"shromažďovat nápady a postřehy (typ obsahu: %s, objekt: %s). Při přidávání "
+"poznámek doporučujeme uvést uživatelské jméno a časové razítko."
+
+#: view/scripto/public-app/media/edit.phtml:15
+msgid "Protection: "
+msgstr "Ochrana: "
+
+#: view/scripto/public-app/media/edit.phtml:16
+msgid "Expiration: "
+msgstr "Vypršení: "
+
+#: view/scripto/public-app/media/edit.phtml:19
+msgid "Status: "
+msgstr "Stav: "
+
+#: view/scripto/public-app/project/browse.phtml:21
+msgid "No Scripto projects found"
+msgstr "Nebyly nalezeny žádné projekty Scripto"
+
+#: view/scripto/public-app/revision/browse-talk.phtml:12
+msgid "Back to notes"
+msgstr "Zpět k poznámkám"
+
+#: view/scripto/public-app/revision/browse-talk.phtml:84
+#: view/scripto/public-app/revision/browse.phtml:83
+msgid "No revisions found"
+msgstr "Nebyly nalezeny žádné revize"
+
+#: view/scripto/public-app/revision/compare-talk.phtml:2
+#, php-format
+msgid "Compare note revisions: %s"
+msgstr "Porovnat revize poznámek: %s"
+
+#: view/scripto/public-app/revision/compare-talk.phtml:6
+#: view/scripto/public-app/revision/compare.phtml:6
+#: view/scripto/public-app/revision/show-talk.phtml:11
+#: view/scripto/public-app/revision/show.phtml:11
+msgid "Return to revision history"
+msgstr "Zpět do historie revizí"
+
+#: view/scripto/public-app/revision/compare.phtml:2
+#, php-format
+msgid "Compare revisions: %s"
+msgstr "Porovnat revize: %s"
+
+#: view/scripto/public-app/revision/show-talk.phtml:2
+#, php-format
+msgid "Notes revision: %s"
+msgstr "Revize poznámek: %s"
+
+#: view/scripto/public-app/revision/show-talk.phtml:4
+#: view/scripto/public-app/revision/show.phtml:4
+#, php-format
+msgid "Revision as of %s by %s"
+msgstr "Revize z %s (autor: %s)"
+
+#: view/scripto/public-app/revision/show-talk.phtml:20
+#: view/scripto/public-app/revision/show.phtml:20
+msgid "No HTML"
+msgstr "Bez HTML"
+
+#: view/scripto/public-app/revision/show.phtml:2
+#, php-format
+msgid "Revision: %s"
+msgstr "Revize: %s"
+
+#: view/scripto/public-app/user/contributions.phtml:2
+#, php-format
+msgid "Contributions by %s"
+msgstr "Příspěvky uživatele %s"
+
+#: view/scripto/public-app/user/watchlist.phtml:3
+msgid "Your watchlist"
+msgstr "Vaše sledované stránky"
+
+#: src/Mediawiki/ApiClient.php:1046
+msgid "MediaWiki returned a response that is not JSON"
+msgstr "MediaWiki vrátila odpověď, která není ve formátu JSON"
+
+#: src/Job/ScriptoJob.php:73
+msgid "Cannot unimport a project without a property."
+msgstr "Nelze zrušit import projektu bez nastavené vlastnosti."
+
+#: src/Job/SyncProject.php:33
+msgid "Cannot sync a project without an item set."
+msgstr "Nelze synchronizovat projekt bez nastavené sady položek."
+
+#: src/Job/ImportProject.php:35
+msgid "Cannot import a project without a property."
+msgstr "Nelze importovat projekt bez nastavené vlastnosti."
+
+#: src/ViewHelper/type_string_map.php:7
+msgid "Documents"
+msgstr "Dokumenty"
+
+#: src/ViewHelper/type_string_map.php:8
+msgid "Manuscripts"
+msgstr "Rukopisy"
+
+#: src/ViewHelper/type_string_map.php:9
+msgid "Books"
+msgstr "Knihy"
+
+#: src/ViewHelper/type_string_map.php:10 src/ViewHelper/type_string_map.php:19
+#: src/Form/ProjectForm.php:168
+msgid "Audio"
+msgstr "Audio"
+
+#: src/ViewHelper/type_string_map.php:11 src/ViewHelper/type_string_map.php:20
+#: src/Form/ProjectForm.php:174
+msgid "Video"
+msgstr "Video"
+
+#: src/ViewHelper/type_string_map.php:12
+msgid "Papers"
+msgstr "Písemnosti"
+
+#: src/ViewHelper/type_string_map.php:13
+msgid "Journals"
+msgstr "Deníky"
+
+#: src/ViewHelper/type_string_map.php:21 src/Form/ProjectForm.php:173
+msgid "Paper"
+msgstr "Písemnost"
+
+#: src/ViewHelper/type_string_map.php:24
+msgid "No Scripto items found"
+msgstr "Nebyly nalezeny žádné položky Scripto"
+
+#: src/ViewHelper/type_string_map.php:25
+msgid "No Scripto documents found"
+msgstr "Nebyly nalezeny žádné dokumenty Scripto"
+
+#: src/ViewHelper/type_string_map.php:26
+msgid "No Scripto manuscripts found"
+msgstr "Nebyly nalezeny žádné rukopisy Scripto"
+
+#: src/ViewHelper/type_string_map.php:27
+msgid "No Scripto books found"
+msgstr "Nebyly nalezeny žádné knihy Scripto"
+
+#: src/ViewHelper/type_string_map.php:28
+msgid "No Scripto audio found"
+msgstr "Nebylo nalezeno žádné audio Scripto"
+
+#: src/ViewHelper/type_string_map.php:29
+msgid "No Scripto video found"
+msgstr "Nebylo nalezeno žádné video Scripto"
+
+#: src/ViewHelper/type_string_map.php:30
+msgid "No Scripto papers found"
+msgstr "Nebyly nalezeny žádné písemnosti Scripto"
+
+#: src/ViewHelper/type_string_map.php:31
+msgid "No Scripto journals found"
+msgstr "Nebyly nalezeny žádné deníky Scripto"
+
+#: src/ViewHelper/type_string_map.php:33
+#, php-format
+msgid "%s items"
+msgstr "Položek: %s"
+
+#: src/ViewHelper/type_string_map.php:34
+#, php-format
+msgid "%s documents"
+msgstr "Dokumentů: %s"
+
+#: src/ViewHelper/type_string_map.php:35
+#, php-format
+msgid "%s manuscripts"
+msgstr "Rukopisů: %s"
+
+#: src/ViewHelper/type_string_map.php:36
+#, php-format
+msgid "%s books"
+msgstr "Knih: %s"
+
+#: src/ViewHelper/type_string_map.php:37
+#, php-format
+msgid "%s audio"
+msgstr "Audio: %s"
+
+#: src/ViewHelper/type_string_map.php:38
+#, php-format
+msgid "%s video"
+msgstr "Videí: %s"
+
+#: src/ViewHelper/type_string_map.php:39
+#, php-format
+msgid "%s papers"
+msgstr "Písemností: %s"
+
+#: src/ViewHelper/type_string_map.php:40
+#, php-format
+msgid "%s journals"
+msgstr "Deníků: %s"
+
+#: src/ViewHelper/type_string_map.php:42
+#, php-format
+msgid "item: %s"
+msgstr "položka: %s"
+
+#: src/ViewHelper/type_string_map.php:43
+#, php-format
+msgid "document: %s"
+msgstr "dokument: %s"
+
+#: src/ViewHelper/type_string_map.php:44
+#, php-format
+msgid "manuscript: %s"
+msgstr "rukopis: %s"
+
+#: src/ViewHelper/type_string_map.php:45
+#, php-format
+msgid "book: %s"
+msgstr "kniha: %s"
+
+#: src/ViewHelper/type_string_map.php:46
+#, php-format
+msgid "audio: %s"
+msgstr "audio: %s"
+
+#: src/ViewHelper/type_string_map.php:47
+#, php-format
+msgid "video: %s"
+msgstr "video: %s"
+
+#: src/ViewHelper/type_string_map.php:48
+#, php-format
+msgid "paper: %s"
+msgstr "písemnost: %s"
+
+#: src/ViewHelper/type_string_map.php:49
+#, php-format
+msgid "journal: %s"
+msgstr "deník: %s"
+
+#: src/ViewHelper/type_string_map.php:51
+msgid "Total item count"
+msgstr "Celkový počet položek"
+
+#: src/ViewHelper/type_string_map.php:52
+msgid "Total document count"
+msgstr "Celkový počet dokumentů"
+
+#: src/ViewHelper/type_string_map.php:53
+msgid "Total manuscript count"
+msgstr "Celkový počet rukopisů"
+
+#: src/ViewHelper/type_string_map.php:54
+msgid "Total book count"
+msgstr "Celkový počet knih"
+
+#: src/ViewHelper/type_string_map.php:55
+msgid "Total audio count"
+msgstr "Celkový počet audiozáznamů"
+
+#: src/ViewHelper/type_string_map.php:56
+msgid "Total video count"
+msgstr "Celkový počet videí"
+
+#: src/ViewHelper/type_string_map.php:57
+msgid "Total paper count"
+msgstr "Celkový počet písemností"
+
+#: src/ViewHelper/type_string_map.php:58
+msgid "Total journal count"
+msgstr "Celkový počet deníků"
+
+#: src/ViewHelper/type_string_map.php:60
+msgid "Is approved item count"
+msgstr "Počet schválených položek"
+
+#: src/ViewHelper/type_string_map.php:61
+msgid "Is approved document count"
+msgstr "Počet schválených dokumentů"
+
+#: src/ViewHelper/type_string_map.php:62
+msgid "Is approved manuscript count"
+msgstr "Počet schválených rukopisů"
+
+#: src/ViewHelper/type_string_map.php:63
+msgid "Is approved book count"
+msgstr "Počet schválených knih"
+
+#: src/ViewHelper/type_string_map.php:64
+msgid "Is approved audio count"
+msgstr "Počet schválených audiozáznamů"
+
+#: src/ViewHelper/type_string_map.php:65
+msgid "Is approved video count"
+msgstr "Počet schválených videí"
+
+#: src/ViewHelper/type_string_map.php:66
+msgid "Is approved paper count"
+msgstr "Počet schválených písemností"
+
+#: src/ViewHelper/type_string_map.php:67
+msgid "Is approved journal count"
+msgstr "Počet schválených deníků"
+
+#: src/ViewHelper/type_string_map.php:69
+msgid "Is not approved item count"
+msgstr "Počet neschválených položek"
+
+#: src/ViewHelper/type_string_map.php:70
+msgid "Is not approved document count"
+msgstr "Počet neschválených dokumentů"
+
+#: src/ViewHelper/type_string_map.php:71
+msgid "Is not approved manuscript count"
+msgstr "Počet neschválených rukopisů"
+
+#: src/ViewHelper/type_string_map.php:72
+msgid "Is not approved book count"
+msgstr "Počet neschválených knih"
+
+#: src/ViewHelper/type_string_map.php:73
+msgid "Is not approved audio count"
+msgstr "Počet neschválených audiozáznamů"
+
+#: src/ViewHelper/type_string_map.php:74
+msgid "Is not approved video count"
+msgstr "Počet neschválených videí"
+
+#: src/ViewHelper/type_string_map.php:75
+msgid "Is not approved paper count"
+msgstr "Počet neschválených písemností"
+
+#: src/ViewHelper/type_string_map.php:76
+msgid "Is not approved journal count"
+msgstr "Počet neschválených deníků"
+
+#: src/ViewHelper/type_string_map.php:78
+msgid "Scripto item metadata"
+msgstr "Metadata položky Scripto"
+
+#: src/ViewHelper/type_string_map.php:79
+msgid "Scripto document metadata"
+msgstr "Metadata dokumentu Scripto"
+
+#: src/ViewHelper/type_string_map.php:80
+msgid "Scripto manuscript metadata"
+msgstr "Metadata rukopisu Scripto"
+
+#: src/ViewHelper/type_string_map.php:81
+msgid "Scripto book metadata"
+msgstr "Metadata knihy Scripto"
+
+#: src/ViewHelper/type_string_map.php:82
+msgid "Scripto audio metadata"
+msgstr "Metadata audia Scripto"
+
+#: src/ViewHelper/type_string_map.php:83
+msgid "Scripto video metadata"
+msgstr "Metadata videa Scripto"
+
+#: src/ViewHelper/type_string_map.php:84
+msgid "Scripto paper metadata"
+msgstr "Metadata písemnosti Scripto"
+
+#: src/ViewHelper/type_string_map.php:85
+msgid "Scripto journal metadata"
+msgstr "Metadata deníku Scripto"
+
+#: src/ViewHelper/type_string_map.php:87
+msgid "Scripto: Item"
+msgstr "Scripto: Položka"
+
+#: src/ViewHelper/type_string_map.php:88
+msgid "Scripto: Document"
+msgstr "Scripto: Dokument"
+
+#: src/ViewHelper/type_string_map.php:89
+msgid "Scripto: Manuscript"
+msgstr "Scripto: Rukopis"
+
+#: src/ViewHelper/type_string_map.php:90
+msgid "Scripto: Book"
+msgstr "Scripto: Kniha"
+
+#: src/ViewHelper/type_string_map.php:91
+msgid "Scripto: Audio"
+msgstr "Scripto: Audio"
+
+#: src/ViewHelper/type_string_map.php:92
+msgid "Scripto: Video"
+msgstr "Scripto: Video"
+
+#: src/ViewHelper/type_string_map.php:93
+msgid "Scripto: Paper"
+msgstr "Scripto: Písemnost"
+
+#: src/ViewHelper/type_string_map.php:94
+msgid "Scripto: Journal"
+msgstr "Scripto: Deník"
+
+#: src/ViewHelper/type_string_map.php:96
+#: src/ViewHelper/breadcrumbs_route_map.php:35
+msgid "Review item"
+msgstr "Zkontrolovat položku"
+
+#: src/ViewHelper/type_string_map.php:97
+msgid "Review document"
+msgstr "Zkontrolovat dokument"
+
+#: src/ViewHelper/type_string_map.php:98
+msgid "Review manuscript"
+msgstr "Zkontrolovat rukopis"
+
+#: src/ViewHelper/type_string_map.php:99
+msgid "Review book"
+msgstr "Zkontrolovat knihu"
+
+#: src/ViewHelper/type_string_map.php:100
+msgid "Review audio"
+msgstr "Zkontrolovat audio"
+
+#: src/ViewHelper/type_string_map.php:101
+msgid "Review video"
+msgstr "Zkontrolovat video"
+
+#: src/ViewHelper/type_string_map.php:102
+msgid "Review paper"
+msgstr "Zkontrolovat písemnost"
+
+#: src/ViewHelper/type_string_map.php:103
+msgid "Review journal"
+msgstr "Zkontrolovat deník"
+
+#: src/ViewHelper/type_string_map.php:105
+msgid "Browse items"
+msgstr "Procházet položky"
+
+#: src/ViewHelper/type_string_map.php:106
+msgid "Browse documents"
+msgstr "Procházet dokumenty"
+
+#: src/ViewHelper/type_string_map.php:107
+msgid "Browse manuscripts"
+msgstr "Procházet rukopisy"
+
+#: src/ViewHelper/type_string_map.php:108
+msgid "Browse books"
+msgstr "Procházet knihy"
+
+#: src/ViewHelper/type_string_map.php:109
+msgid "Browse audio"
+msgstr "Procházet audio"
+
+#: src/ViewHelper/type_string_map.php:110
+msgid "Browse video"
+msgstr "Procházet videa"
+
+#: src/ViewHelper/type_string_map.php:111
+msgid "Browse papers"
+msgstr "Procházet písemnosti"
+
+#: src/ViewHelper/type_string_map.php:112
+msgid "Browse journals"
+msgstr "Procházet deníky"
+
+#: src/ViewHelper/type_string_map.php:118
+msgid "Medias"
+msgstr "Média"
+
+#: src/ViewHelper/type_string_map.php:121
+msgid "Images"
+msgstr "Obrázky"
+
+#: src/ViewHelper/type_string_map.php:122
+msgid "Sections"
+msgstr "Sekce"
+
+#: src/ViewHelper/type_string_map.php:123
+msgid "Segments"
+msgstr "Segmenty"
+
+#: src/ViewHelper/type_string_map.php:124
+msgid "Folios"
+msgstr "Folia"
+
+#: src/ViewHelper/type_string_map.php:125
+msgid "Sheets"
+msgstr "Listy"
+
+#: src/ViewHelper/type_string_map.php:126
+msgid "Entries"
+msgstr "Záznamy"
+
+#: src/ViewHelper/type_string_map.php:131 src/Form/ProjectForm.php:191
+msgid "Section"
+msgstr "Sekce"
+
+#: src/ViewHelper/type_string_map.php:132 src/Form/ProjectForm.php:192
+msgid "Segment"
+msgstr "Segment"
+
+#: src/ViewHelper/type_string_map.php:133 src/Form/ProjectForm.php:188
+msgid "Folio"
+msgstr "Folio"
+
+#: src/ViewHelper/type_string_map.php:134 src/Form/ProjectForm.php:193
+msgid "Sheet"
+msgstr "List"
+
+#: src/ViewHelper/type_string_map.php:135 src/Form/ProjectForm.php:187
+msgid "Entry"
+msgstr "Záznam"
+
+#: src/ViewHelper/type_string_map.php:138
+msgid "Primary page"
+msgstr "Hlavní stránka"
+
+#: src/ViewHelper/type_string_map.php:139
+msgid "Primary image"
+msgstr "Hlavní obrázek"
+
+#: src/ViewHelper/type_string_map.php:140
+msgid "Primary section"
+msgstr "Hlavní sekce"
+
+#: src/ViewHelper/type_string_map.php:141
+msgid "Primary segment"
+msgstr "Hlavní segment"
+
+#: src/ViewHelper/type_string_map.php:142
+msgid "Primary folio"
+msgstr "Hlavní folio"
+
+#: src/ViewHelper/type_string_map.php:143
+msgid "Primary sheet"
+msgstr "Hlavní list"
+
+#: src/ViewHelper/type_string_map.php:144
+msgid "Primary entry"
+msgstr "Hlavní záznam"
+
+#: src/ViewHelper/type_string_map.php:146
+msgid "Approved medias"
+msgstr "Schválená média"
+
+#: src/ViewHelper/type_string_map.php:147
+msgid "Approved media"
+msgstr "Schválená média"
+
+#: src/ViewHelper/type_string_map.php:148
+msgid "Approved pages"
+msgstr "Schválené stránky"
+
+#: src/ViewHelper/type_string_map.php:149
+msgid "Approved images"
+msgstr "Schválené obrázky"
+
+#: src/ViewHelper/type_string_map.php:150
+msgid "Approved sections"
+msgstr "Schválené sekce"
+
+#: src/ViewHelper/type_string_map.php:151
+msgid "Approved segments"
+msgstr "Schválené segmenty"
+
+#: src/ViewHelper/type_string_map.php:152
+msgid "Approved folios"
+msgstr "Schválená folia"
+
+#: src/ViewHelper/type_string_map.php:153
+msgid "Approved sheets"
+msgstr "Schválené listy"
+
+#: src/ViewHelper/type_string_map.php:154
+msgid "Approved entries"
+msgstr "Schválené záznamy"
+
+#: src/ViewHelper/type_string_map.php:156
+#, php-format
+msgid "Media #%s"
+msgstr "Médium #%s"
+
+#: src/ViewHelper/type_string_map.php:157
+#, php-format
+msgid "Page #%s"
+msgstr "Stránka #%s"
+
+#: src/ViewHelper/type_string_map.php:158
+#, php-format
+msgid "Image #%s"
+msgstr "Obrázek #%s"
+
+#: src/ViewHelper/type_string_map.php:159
+#, php-format
+msgid "Section #%s"
+msgstr "Sekce #%s"
+
+#: src/ViewHelper/type_string_map.php:160
+#, php-format
+msgid "Segment #%s"
+msgstr "Segment #%s"
+
+#: src/ViewHelper/type_string_map.php:161
+#, php-format
+msgid "Folio #%s"
+msgstr "Folio #%s"
+
+#: src/ViewHelper/type_string_map.php:162
+#, php-format
+msgid "Sheet #%s"
+msgstr "List #%s"
+
+#: src/ViewHelper/type_string_map.php:163
+#, php-format
+msgid "Entry #%s"
+msgstr "Záznam #%s"
+
+#: src/ViewHelper/type_string_map.php:165
+#, php-format
+msgid "Media #%s notes"
+msgstr "Poznámky – médium #%s"
+
+#: src/ViewHelper/type_string_map.php:166
+#, php-format
+msgid "Page #%s notes"
+msgstr "Poznámky – stránka #%s"
+
+#: src/ViewHelper/type_string_map.php:167
+#, php-format
+msgid "Image #%s notes"
+msgstr "Poznámky – obrázek #%s"
+
+#: src/ViewHelper/type_string_map.php:168
+#, php-format
+msgid "Section #%s notes"
+msgstr "Poznámky – sekce #%s"
+
+#: src/ViewHelper/type_string_map.php:169
+#, php-format
+msgid "Segment #%s notes"
+msgstr "Poznámky – segment #%s"
+
+#: src/ViewHelper/type_string_map.php:170
+#, php-format
+msgid "Folio #%s notes"
+msgstr "Poznámky – folio #%s"
+
+#: src/ViewHelper/type_string_map.php:171
+#, php-format
+msgid "Sheet #%s notes"
+msgstr "Poznámky – list #%s"
+
+#: src/ViewHelper/type_string_map.php:172
+#, php-format
+msgid "Entry #%s notes"
+msgstr "Poznámky – záznam #%s"
+
+#: src/ViewHelper/type_string_map.php:174
+msgid "Media count"
+msgstr "Počet médií"
+
+#: src/ViewHelper/type_string_map.php:175
+msgid "Page count"
+msgstr "Počet stránek"
+
+#: src/ViewHelper/type_string_map.php:176
+msgid "Image count"
+msgstr "Počet obrázků"
+
+#: src/ViewHelper/type_string_map.php:177
+msgid "Section count"
+msgstr "Počet sekcí"
+
+#: src/ViewHelper/type_string_map.php:178
+msgid "Segment count"
+msgstr "Počet segmentů"
+
+#: src/ViewHelper/type_string_map.php:179
+msgid "Folio count"
+msgstr "Počet folií"
+
+#: src/ViewHelper/type_string_map.php:180
+msgid "Sheet count"
+msgstr "Počet listů"
+
+#: src/ViewHelper/type_string_map.php:181
+msgid "Entry count"
+msgstr "Počet záznamů"
+
+#: src/ViewHelper/type_string_map.php:183
+msgid "Total media count"
+msgstr "Celkový počet médií"
+
+#: src/ViewHelper/type_string_map.php:184
+msgid "Total page count"
+msgstr "Celkový počet stránek"
+
+#: src/ViewHelper/type_string_map.php:185
+msgid "Total image count"
+msgstr "Celkový počet obrázků"
+
+#: src/ViewHelper/type_string_map.php:186
+msgid "Total section count"
+msgstr "Celkový počet sekcí"
+
+#: src/ViewHelper/type_string_map.php:187
+msgid "Total segment count"
+msgstr "Celkový počet segmentů"
+
+#: src/ViewHelper/type_string_map.php:188
+msgid "Total folio count"
+msgstr "Celkový počet folií"
+
+#: src/ViewHelper/type_string_map.php:189
+msgid "Total sheet count"
+msgstr "Celkový počet listů"
+
+#: src/ViewHelper/type_string_map.php:190
+msgid "Total entry count"
+msgstr "Celkový počet záznamů"
+
+#: src/ViewHelper/type_string_map.php:192
+msgid "Is approved media count"
+msgstr "Počet schválených médií"
+
+#: src/ViewHelper/type_string_map.php:193
+msgid "Is approved page count"
+msgstr "Počet schválených stránek"
+
+#: src/ViewHelper/type_string_map.php:194
+msgid "Is approved image count"
+msgstr "Počet schválených obrázků"
+
+#: src/ViewHelper/type_string_map.php:195
+msgid "Is approved section count"
+msgstr "Počet schválených sekcí"
+
+#: src/ViewHelper/type_string_map.php:196
+msgid "Is approved segment count"
+msgstr "Počet schválených segmentů"
+
+#: src/ViewHelper/type_string_map.php:197
+msgid "Is approved folio count"
+msgstr "Počet schválených folií"
+
+#: src/ViewHelper/type_string_map.php:198
+msgid "Is approved sheet count"
+msgstr "Počet schválených listů"
+
+#: src/ViewHelper/type_string_map.php:199
+msgid "Is approved entry count"
+msgstr "Počet schválených záznamů"
+
+#: src/ViewHelper/type_string_map.php:201
+msgid "Is completed media count"
+msgstr "Počet dokončených médií"
+
+#: src/ViewHelper/type_string_map.php:202
+msgid "Is completed page count"
+msgstr "Počet dokončených stránek"
+
+#: src/ViewHelper/type_string_map.php:203
+msgid "Is completed image count"
+msgstr "Počet dokončených obrázků"
+
+#: src/ViewHelper/type_string_map.php:204
+msgid "Is completed section count"
+msgstr "Počet dokončených sekcí"
+
+#: src/ViewHelper/type_string_map.php:205
+msgid "Is completed segment count"
+msgstr "Počet dokončených segmentů"
+
+#: src/ViewHelper/type_string_map.php:206
+msgid "Is completed folio count"
+msgstr "Počet dokončených folií"
+
+#: src/ViewHelper/type_string_map.php:207
+msgid "Is completed sheet count"
+msgstr "Počet dokončených listů"
+
+#: src/ViewHelper/type_string_map.php:208
+msgid "Is completed entry count"
+msgstr "Počet dokončených záznamů"
+
+#: src/ViewHelper/type_string_map.php:210
+msgid "Is in progress media count"
+msgstr "Počet rozpracovaných médií"
+
+#: src/ViewHelper/type_string_map.php:211
+msgid "Is in progress page count"
+msgstr "Počet rozpracovaných stránek"
+
+#: src/ViewHelper/type_string_map.php:212
+msgid "Is in progress image count"
+msgstr "Počet rozpracovaných obrázků"
+
+#: src/ViewHelper/type_string_map.php:213
+msgid "Is in progress section count"
+msgstr "Počet rozpracovaných sekcí"
+
+#: src/ViewHelper/type_string_map.php:214
+msgid "Is in progress segment count"
+msgstr "Počet rozpracovaných segmentů"
+
+#: src/ViewHelper/type_string_map.php:215
+msgid "Is in progress folio count"
+msgstr "Počet rozpracovaných folií"
+
+#: src/ViewHelper/type_string_map.php:216
+msgid "Is in progress sheet count"
+msgstr "Počet rozpracovaných listů"
+
+#: src/ViewHelper/type_string_map.php:217
+msgid "Is in progress entry count"
+msgstr "Počet rozpracovaných záznamů"
+
+#: src/ViewHelper/type_string_map.php:219
+msgid "Is edited after approved media count"
+msgstr "Počet médií upravených po schválení"
+
+#: src/ViewHelper/type_string_map.php:220
+msgid "Is edited after approved page count"
+msgstr "Počet stránek upravených po schválení"
+
+#: src/ViewHelper/type_string_map.php:221
+msgid "Is edited after approved image count"
+msgstr "Počet obrázků upravených po schválení"
+
+#: src/ViewHelper/type_string_map.php:222
+msgid "Is edited after approved section count"
+msgstr "Počet sekcí upravených po schválení"
+
+#: src/ViewHelper/type_string_map.php:223
+msgid "Is edited after approved segment count"
+msgstr "Počet segmentů upravených po schválení"
+
+#: src/ViewHelper/type_string_map.php:224
+msgid "Is edited after approved folio count"
+msgstr "Počet folií upravených po schválení"
+
+#: src/ViewHelper/type_string_map.php:225
+msgid "Is edited after approved sheet count"
+msgstr "Počet listů upravených po schválení"
+
+#: src/ViewHelper/type_string_map.php:226
+msgid "Is edited after approved entry count"
+msgstr "Počet záznamů upravených po schválení"
+
+#: src/ViewHelper/type_string_map.php:228
+msgid "Is edited after imported media count"
+msgstr "Počet médií upravených po importu"
+
+#: src/ViewHelper/type_string_map.php:229
+msgid "Is edited after imported page count"
+msgstr "Počet stránek upravených po importu"
+
+#: src/ViewHelper/type_string_map.php:230
+msgid "Is edited after imported image count"
+msgstr "Počet obrázků upravených po importu"
+
+#: src/ViewHelper/type_string_map.php:231
+msgid "Is edited after imported section count"
+msgstr "Počet sekcí upravených po importu"
+
+#: src/ViewHelper/type_string_map.php:232
+msgid "Is edited after imported segment count"
+msgstr "Počet segmentů upravených po importu"
+
+#: src/ViewHelper/type_string_map.php:233
+msgid "Is edited after imported folio count"
+msgstr "Počet folií upravených po importu"
+
+#: src/ViewHelper/type_string_map.php:234
+msgid "Is edited after imported sheet count"
+msgstr "Počet listů upravených po importu"
+
+#: src/ViewHelper/type_string_map.php:235
+msgid "Is edited after imported entry count"
+msgstr "Počet záznamů upravených po importu"
+
+#: src/ViewHelper/type_string_map.php:237
+msgid "Is synced after imported media count"
+msgstr "Počet médií synchronizovaných po importu"
+
+#: src/ViewHelper/type_string_map.php:238
+msgid "Is synced after imported page count"
+msgstr "Počet stránek synchronizovaných po importu"
+
+#: src/ViewHelper/type_string_map.php:239
+msgid "Is synced after imported image count"
+msgstr "Počet obrázků synchronizovaných po importu"
+
+#: src/ViewHelper/type_string_map.php:240
+msgid "Is synced after imported section count"
+msgstr "Počet sekcí synchronizovaných po importu"
+
+#: src/ViewHelper/type_string_map.php:241
+msgid "Is synced after imported segment count"
+msgstr "Počet segmentů synchronizovaných po importu"
+
+#: src/ViewHelper/type_string_map.php:242
+msgid "Is synced after imported folio count"
+msgstr "Počet folií synchronizovaných po importu"
+
+#: src/ViewHelper/type_string_map.php:243
+msgid "Is synced after imported sheet count"
+msgstr "Počet listů synchronizovaných po importu"
+
+#: src/ViewHelper/type_string_map.php:244
+msgid "Is synced after imported entry count"
+msgstr "Počet záznamů synchronizovaných po importu"
+
+#: src/ViewHelper/type_string_map.php:247
+msgid "Select page"
+msgstr "Vyberte stránku"
+
+#: src/ViewHelper/type_string_map.php:248
+msgid "Select image"
+msgstr "Vyberte obrázek"
+
+#: src/ViewHelper/type_string_map.php:249
+msgid "Select section"
+msgstr "Vyberte sekci"
+
+#: src/ViewHelper/type_string_map.php:250
+msgid "Select segment"
+msgstr "Vyberte segment"
+
+#: src/ViewHelper/type_string_map.php:251
+msgid "Select folio"
+msgstr "Vyberte folio"
+
+#: src/ViewHelper/type_string_map.php:252
+msgid "Select sheet"
+msgstr "Vyberte list"
+
+#: src/ViewHelper/type_string_map.php:253
+msgid "Select entry"
+msgstr "Vyberte záznam"
+
+#: src/ViewHelper/type_string_map.php:255
+msgid "No Scripto media found"
+msgstr "Nebyla nalezena žádná média Scripto"
+
+#: src/ViewHelper/type_string_map.php:256
+msgid "No Scripto pages found"
+msgstr "Nebyly nalezeny žádné stránky Scripto"
+
+#: src/ViewHelper/type_string_map.php:257
+msgid "No Scripto images found"
+msgstr "Nebyly nalezeny žádné obrázky Scripto"
+
+#: src/ViewHelper/type_string_map.php:258
+msgid "No Scripto sections found"
+msgstr "Nebyly nalezeny žádné sekce Scripto"
+
+#: src/ViewHelper/type_string_map.php:259
+msgid "No Scripto segments found"
+msgstr "Nebyly nalezeny žádné segmenty Scripto"
+
+#: src/ViewHelper/type_string_map.php:260
+msgid "No Scripto folios found"
+msgstr "Nebyla nalezena žádná folia Scripto"
+
+#: src/ViewHelper/type_string_map.php:261
+msgid "No Scripto sheets found"
+msgstr "Nebyly nalezeny žádné listy Scripto"
+
+#: src/ViewHelper/type_string_map.php:262
+msgid "No Scripto entries found"
+msgstr "Nebyly nalezeny žádné záznamy Scripto"
+
+#: src/ViewHelper/type_string_map.php:264
+msgid "Scripto: Media"
+msgstr "Scripto: Médium"
+
+#: src/ViewHelper/type_string_map.php:265
+msgid "Scripto: Page"
+msgstr "Scripto: Stránka"
+
+#: src/ViewHelper/type_string_map.php:266
+msgid "Scripto: Image"
+msgstr "Scripto: Obrázek"
+
+#: src/ViewHelper/type_string_map.php:267
+msgid "Scripto: Section"
+msgstr "Scripto: Sekce"
+
+#: src/ViewHelper/type_string_map.php:268
+msgid "Scripto: Segment"
+msgstr "Scripto: Segment"
+
+#: src/ViewHelper/type_string_map.php:269
+msgid "Scripto: Folio"
+msgstr "Scripto: Folio"
+
+#: src/ViewHelper/type_string_map.php:270
+msgid "Scripto: Sheet"
+msgstr "Scripto: List"
+
+#: src/ViewHelper/type_string_map.php:271
+msgid "Scripto: Entry"
+msgstr "Scripto: Záznam"
+
+#: src/ViewHelper/type_string_map.php:273 src/Form/MediaForm.php:31
+msgid "Mark media as not complete"
+msgstr "Označit médium jako nedokončené"
+
+#: src/ViewHelper/type_string_map.php:274
+msgid "Mark page as not complete"
+msgstr "Označit stránku jako nedokončenou"
+
+#: src/ViewHelper/type_string_map.php:275
+msgid "Mark image as not complete"
+msgstr "Označit obrázek jako nedokončený"
+
+#: src/ViewHelper/type_string_map.php:276
+msgid "Mark section as not complete"
+msgstr "Označit sekci jako nedokončenou"
+
+#: src/ViewHelper/type_string_map.php:277
+msgid "Mark segment as not complete"
+msgstr "Označit segment jako nedokončený"
+
+#: src/ViewHelper/type_string_map.php:278
+msgid "Mark folio as not complete"
+msgstr "Označit folio jako nedokončené"
+
+#: src/ViewHelper/type_string_map.php:279
+msgid "Mark sheet as not complete"
+msgstr "Označit list jako nedokončený"
+
+#: src/ViewHelper/type_string_map.php:280
+msgid "Mark entry as not complete"
+msgstr "Označit záznam jako nedokončený"
+
+#: src/ViewHelper/type_string_map.php:282
+msgid "Mark media as complete"
+msgstr "Označit médium jako dokončené"
+
+#: src/ViewHelper/type_string_map.php:283
+msgid "Mark page as complete"
+msgstr "Označit stránku jako dokončenou"
+
+#: src/ViewHelper/type_string_map.php:284
+msgid "Mark image as complete"
+msgstr "Označit obrázek jako dokončený"
+
+#: src/ViewHelper/type_string_map.php:285
+msgid "Mark section as complete"
+msgstr "Označit sekci jako dokončenou"
+
+#: src/ViewHelper/type_string_map.php:286
+msgid "Mark segment as complete"
+msgstr "Označit segment jako dokončený"
+
+#: src/ViewHelper/type_string_map.php:287
+msgid "Mark folio as complete"
+msgstr "Označit folio jako dokončené"
+
+#: src/ViewHelper/type_string_map.php:288
+msgid "Mark sheet as complete"
+msgstr "Označit list jako dokončený"
+
+#: src/ViewHelper/type_string_map.php:289
+msgid "Mark entry as complete"
+msgstr "Označit záznam jako dokončený"
+
+#: src/ViewHelper/type_string_map.php:291 src/Form/MediaForm.php:56
+msgid "Mark media as not approved"
+msgstr "Označit médium jako neschválené"
+
+#: src/ViewHelper/type_string_map.php:292
+msgid "Mark page as not approved"
+msgstr "Označit stránku jako neschválenou"
+
+#: src/ViewHelper/type_string_map.php:293
+msgid "Mark image as not approved"
+msgstr "Označit obrázek jako neschválený"
+
+#: src/ViewHelper/type_string_map.php:294
+msgid "Mark section as not approved"
+msgstr "Označit sekci jako neschválenou"
+
+#: src/ViewHelper/type_string_map.php:295
+msgid "Mark segment as not approved"
+msgstr "Označit segment jako neschválený"
+
+#: src/ViewHelper/type_string_map.php:296
+msgid "Mark folio as not approved"
+msgstr "Označit folio jako neschválené"
+
+#: src/ViewHelper/type_string_map.php:297
+msgid "Mark sheet as not approved"
+msgstr "Označit list jako neschválený"
+
+#: src/ViewHelper/type_string_map.php:298
+msgid "Mark entry as not approved"
+msgstr "Označit záznam jako neschválený"
+
+#: src/ViewHelper/type_string_map.php:300
+msgid "Mark media as approved"
+msgstr "Označit médium jako schválené"
+
+#: src/ViewHelper/type_string_map.php:301
+msgid "Mark page as approved"
+msgstr "Označit stránku jako schválenou"
+
+#: src/ViewHelper/type_string_map.php:302
+msgid "Mark image as approved"
+msgstr "Označit obrázek jako schválený"
+
+#: src/ViewHelper/type_string_map.php:303
+msgid "Mark section as approved"
+msgstr "Označit sekci jako schválenou"
+
+#: src/ViewHelper/type_string_map.php:304
+msgid "Mark segment as approved"
+msgstr "Označit segment jako schválený"
+
+#: src/ViewHelper/type_string_map.php:305
+msgid "Mark folio as approved"
+msgstr "Označit folio jako schválené"
+
+#: src/ViewHelper/type_string_map.php:306
+msgid "Mark sheet as approved"
+msgstr "Označit list jako schválený"
+
+#: src/ViewHelper/type_string_map.php:307
+msgid "Mark entry as approved"
+msgstr "Označit záznam jako schválený"
+
+#: src/ViewHelper/type_string_map.php:309
+msgid "Scripto media metadata"
+msgstr "Metadata média Scripto"
+
+#: src/ViewHelper/type_string_map.php:310
+msgid "Scripto page metadata"
+msgstr "Metadata stránky Scripto"
+
+#: src/ViewHelper/type_string_map.php:311
+msgid "Scripto image metadata"
+msgstr "Metadata obrázku Scripto"
+
+#: src/ViewHelper/type_string_map.php:312
+msgid "Scripto section metadata"
+msgstr "Metadata sekce Scripto"
+
+#: src/ViewHelper/type_string_map.php:313
+msgid "Scripto segment metadata"
+msgstr "Metadata segmentu Scripto"
+
+#: src/ViewHelper/type_string_map.php:314
+msgid "Scripto folio metadata"
+msgstr "Metadata folia Scripto"
+
+#: src/ViewHelper/type_string_map.php:315
+msgid "Scripto sheet metadata"
+msgstr "Metadata listu Scripto"
+
+#: src/ViewHelper/type_string_map.php:316
+msgid "Scripto entry metadata"
+msgstr "Metadata záznamu Scripto"
+
+#: src/ViewHelper/type_string_map.php:318
+msgid "Batch edit medias"
+msgstr "Hromadná úprava médií"
+
+#: src/ViewHelper/type_string_map.php:320
+msgid "Batch edit pages"
+msgstr "Hromadná úprava stránek"
+
+#: src/ViewHelper/type_string_map.php:321
+msgid "Batch edit images"
+msgstr "Hromadná úprava obrázků"
+
+#: src/ViewHelper/type_string_map.php:322
+msgid "Batch edit sections"
+msgstr "Hromadná úprava sekcí"
+
+#: src/ViewHelper/type_string_map.php:323
+msgid "Batch edit segments"
+msgstr "Hromadná úprava segmentů"
+
+#: src/ViewHelper/type_string_map.php:324
+msgid "Batch edit folios"
+msgstr "Hromadná úprava folií"
+
+#: src/ViewHelper/type_string_map.php:325
+msgid "Batch edit sheets"
+msgstr "Hromadná úprava listů"
+
+#: src/ViewHelper/type_string_map.php:326
+msgid "Batch edit entries"
+msgstr "Hromadná úprava záznamů"
+
+#: src/ViewHelper/type_string_map.php:328
+msgid "Batch edit all medias"
+msgstr "Hromadná úprava všech médií"
+
+#: src/ViewHelper/type_string_map.php:329
+msgid "Batch edit all media"
+msgstr "Hromadná úprava všech médií"
+
+#: src/ViewHelper/type_string_map.php:330
+msgid "Batch edit all pages"
+msgstr "Hromadná úprava všech stránek"
+
+#: src/ViewHelper/type_string_map.php:331
+msgid "Batch edit all images"
+msgstr "Hromadná úprava všech obrázků"
+
+#: src/ViewHelper/type_string_map.php:332
+msgid "Batch edit all sections"
+msgstr "Hromadná úprava všech sekcí"
+
+#: src/ViewHelper/type_string_map.php:333
+msgid "Batch edit all segments"
+msgstr "Hromadná úprava všech segmentů"
+
+#: src/ViewHelper/type_string_map.php:334
+msgid "Batch edit all folios"
+msgstr "Hromadná úprava všech folií"
+
+#: src/ViewHelper/type_string_map.php:335
+msgid "Batch edit all sheets"
+msgstr "Hromadná úprava všech listů"
+
+#: src/ViewHelper/type_string_map.php:336
+msgid "Batch edit all entries"
+msgstr "Hromadná úprava všech záznamů"
+
+#: src/ViewHelper/type_string_map.php:338
+msgid "Affected medias"
+msgstr "Dotčená média"
+
+#: src/ViewHelper/type_string_map.php:340
+msgid "Affected pages"
+msgstr "Dotčené stránky"
+
+#: src/ViewHelper/type_string_map.php:341
+msgid "Affected images"
+msgstr "Dotčené obrázky"
+
+#: src/ViewHelper/type_string_map.php:342
+msgid "Affected sections"
+msgstr "Dotčené sekce"
+
+#: src/ViewHelper/type_string_map.php:343
+msgid "Affected segments"
+msgstr "Dotčené segmenty"
+
+#: src/ViewHelper/type_string_map.php:344
+msgid "Affected folios"
+msgstr "Dotčená folia"
+
+#: src/ViewHelper/type_string_map.php:345
+msgid "Affected sheets"
+msgstr "Dotčené listy"
+
+#: src/ViewHelper/type_string_map.php:346
+msgid "Affected entries"
+msgstr "Dotčené záznamy"
+
+#: src/ViewHelper/type_string_map.php:348
+#, php-format
+msgid "You are editing the following %s medias"
+msgstr "Upravujete následující média (%s)"
+
+#: src/ViewHelper/type_string_map.php:349
+#, php-format
+msgid "You are editing the following %s media"
+msgstr "Upravujete následující média (%s)"
+
+#: src/ViewHelper/type_string_map.php:350
+#, php-format
+msgid "You are editing the following %s pages"
+msgstr "Upravujete následující stránky (%s)"
+
+#: src/ViewHelper/type_string_map.php:351
+#, php-format
+msgid "You are editing the following %s images"
+msgstr "Upravujete následující obrázky (%s)"
+
+#: src/ViewHelper/type_string_map.php:352
+#, php-format
+msgid "You are editing the following %s sections"
+msgstr "Upravujete následující sekce (%s)"
+
+#: src/ViewHelper/type_string_map.php:353
+#, php-format
+msgid "You are editing the following %s segments"
+msgstr "Upravujete následující segmenty (%s)"
+
+#: src/ViewHelper/type_string_map.php:354
+#, php-format
+msgid "You are editing the following %s folios"
+msgstr "Upravujete následující folia (%s)"
+
+#: src/ViewHelper/type_string_map.php:355
+#, php-format
+msgid "You are editing the following %s sheets"
+msgstr "Upravujete následující listy (%s)"
+
+#: src/ViewHelper/type_string_map.php:356
+#, php-format
+msgid "You are editing the following %s entries"
+msgstr "Upravujete následující záznamy (%s)"
+
+#: src/ViewHelper/type_string_map.php:358
+#, php-format
+msgid "You are editing %s medias"
+msgstr "Upravujete média (celkem %s)"
+
+#: src/ViewHelper/type_string_map.php:359
+#, php-format
+msgid "You are editing %s media"
+msgstr "Upravujete média (celkem %s)"
+
+#: src/ViewHelper/type_string_map.php:360
+#, php-format
+msgid "You are editing %s pages"
+msgstr "Upravujete stránky (celkem %s)"
+
+#: src/ViewHelper/type_string_map.php:361
+#, php-format
+msgid "You are editing %s images"
+msgstr "Upravujete obrázky (celkem %s)"
+
+#: src/ViewHelper/type_string_map.php:362
+#, php-format
+msgid "You are editing %s sections"
+msgstr "Upravujete sekce (celkem %s)"
+
+#: src/ViewHelper/type_string_map.php:363
+#, php-format
+msgid "You are editing %s segments"
+msgstr "Upravujete segmenty (celkem %s)"
+
+#: src/ViewHelper/type_string_map.php:364
+#, php-format
+msgid "You are editing %s folios"
+msgstr "Upravujete folia (celkem %s)"
+
+#: src/ViewHelper/type_string_map.php:365
+#, php-format
+msgid "You are editing %s sheets"
+msgstr "Upravujete listy (celkem %s)"
+
+#: src/ViewHelper/type_string_map.php:366
+#, php-format
+msgid "You are editing %s entries"
+msgstr "Upravujete záznamy (celkem %s)"
+
+#: src/ViewHelper/type_string_map.php:368
+msgid "This Scripto media has no revisions."
+msgstr "Toto médium Scripto nemá žádné revize."
+
+#: src/ViewHelper/type_string_map.php:369
+msgid "This Scripto page has no revisions."
+msgstr "Tato stránka Scripto nemá žádné revize."
+
+#: src/ViewHelper/type_string_map.php:370
+msgid "This Scripto image has no revisions."
+msgstr "Tento obrázek Scripto nemá žádné revize."
+
+#: src/ViewHelper/type_string_map.php:371
+msgid "This Scripto section has no revisions."
+msgstr "Tato sekce Scripto nemá žádné revize."
+
+#: src/ViewHelper/type_string_map.php:372
+msgid "This Scripto segment has no revisions."
+msgstr "Tento segment Scripto nemá žádné revize."
+
+#: src/ViewHelper/type_string_map.php:373
+msgid "This Scripto folio has no revisions."
+msgstr "Toto folio Scripto nemá žádné revize."
+
+#: src/ViewHelper/type_string_map.php:374
+msgid "This Scripto sheet has no revisions."
+msgstr "Tento list Scripto nemá žádné revize."
+
+#: src/ViewHelper/type_string_map.php:375
+msgid "This Scripto entry has no revisions"
+msgstr "Tento záznam Scripto nemá žádné revize"
+
+#: src/ViewHelper/type_string_map.php:377
+#: src/ViewHelper/breadcrumbs_route_map.php:40
+msgid "Review media"
+msgstr "Zkontrolovat médium"
+
+#: src/ViewHelper/type_string_map.php:378
+#: src/ViewHelper/type_string_map.php:379
+msgid "Review page"
+msgstr "Zkontrolovat stránku"
+
+#: src/ViewHelper/type_string_map.php:380
+msgid "Review section"
+msgstr "Zkontrolovat sekci"
+
+#: src/ViewHelper/type_string_map.php:381
+msgid "Review segment"
+msgstr "Zkontrolovat segment"
+
+#: src/ViewHelper/type_string_map.php:382
+msgid "Review folio"
+msgstr "Zkontrolovat folio"
+
+#: src/ViewHelper/type_string_map.php:383
+msgid "Review sheet"
+msgstr "Zkontrolovat list"
+
+#: src/ViewHelper/type_string_map.php:384
+msgid "Review entry"
+msgstr "Zkontrolovat záznam"
+
+#: src/ViewHelper/type_string_map.php:386
+#, php-format
+msgid "%s: Media #%s"
+msgstr "%s: Médium #%s"
+
+#: src/ViewHelper/type_string_map.php:387
+#, php-format
+msgid "%s: Page #%s"
+msgstr "%s: Stránka #%s"
+
+#: src/ViewHelper/type_string_map.php:388
+#, php-format
+msgid "%s: Image #%s"
+msgstr "%s: Obrázek #%s"
+
+#: src/ViewHelper/type_string_map.php:389
+#, php-format
+msgid "%s: Section #%s"
+msgstr "%s: Sekce #%s"
+
+#: src/ViewHelper/type_string_map.php:390
+#, php-format
+msgid "%s: Segment #%s"
+msgstr "%s: Segment #%s"
+
+#: src/ViewHelper/type_string_map.php:391
+#, php-format
+msgid "%s: Folio #%s"
+msgstr "%s: Folio #%s"
+
+#: src/ViewHelper/type_string_map.php:392
+#, php-format
+msgid "%s: Sheet #%s"
+msgstr "%s: List #%s"
+
+#: src/ViewHelper/type_string_map.php:393
+#, php-format
+msgid "%s: Entry #%s"
+msgstr "%s: Záznam #%s"
+
+#: src/ViewHelper/type_string_map.php:395
+#, php-format
+msgid "Notes for %s: Media #%s"
+msgstr "Poznámky pro %s: Médium #%s"
+
+#: src/ViewHelper/type_string_map.php:396
+#, php-format
+msgid "Notes for %s: Page #%s"
+msgstr "Poznámky pro %s: Stránka #%s"
+
+#: src/ViewHelper/type_string_map.php:397
+#, php-format
+msgid "Notes for %s: Image #%s"
+msgstr "Poznámky pro %s: Obrázek #%s"
+
+#: src/ViewHelper/type_string_map.php:398
+#, php-format
+msgid "Notes for %s: Section #%s"
+msgstr "Poznámky pro %s: Sekce #%s"
+
+#: src/ViewHelper/type_string_map.php:399
+#, php-format
+msgid "Notes for %s: Segment #%s"
+msgstr "Poznámky pro %s: Segment #%s"
+
+#: src/ViewHelper/type_string_map.php:400
+#, php-format
+msgid "Notes for %s: Folio #%s"
+msgstr "Poznámky pro %s: Folio #%s"
+
+#: src/ViewHelper/type_string_map.php:401
+#, php-format
+msgid "Notes for %s: Sheet #%s"
+msgstr "Poznámky pro %s: List #%s"
+
+#: src/ViewHelper/type_string_map.php:402
+#, php-format
+msgid "Notes for %s: Entry #%s"
+msgstr "Poznámky pro %s: Záznam #%s"
+
+#: src/ViewHelper/type_string_map.php:404 src/ViewHelper/Scripto.php:517
+msgid "Stop tracking media"
+msgstr "Přestat sledovat médium"
+
+#: src/ViewHelper/type_string_map.php:405
+msgid "Stop tracking page"
+msgstr "Přestat sledovat stránku"
+
+#: src/ViewHelper/type_string_map.php:406
+msgid "Stop tracking image"
+msgstr "Přestat sledovat obrázek"
+
+#: src/ViewHelper/type_string_map.php:407
+msgid "Stop tracking section"
+msgstr "Přestat sledovat sekci"
+
+#: src/ViewHelper/type_string_map.php:408
+msgid "Stop tracking segment"
+msgstr "Přestat sledovat segment"
+
+#: src/ViewHelper/type_string_map.php:409
+msgid "Stop tracking folio"
+msgstr "Přestat sledovat folio"
+
+#: src/ViewHelper/type_string_map.php:410
+msgid "Stop tracking sheet"
+msgstr "Přestat sledovat list"
+
+#: src/ViewHelper/type_string_map.php:411
+msgid "Stop tracking entry"
+msgstr "Přestat sledovat záznam"
+
+#: src/ViewHelper/type_string_map.php:413
+msgid "Watch media"
+msgstr "Sledovat médium"
+
+#: src/ViewHelper/type_string_map.php:414
+msgid "Watch page"
+msgstr "Sledovat stránku"
+
+#: src/ViewHelper/type_string_map.php:415
+msgid "Watch image"
+msgstr "Sledovat obrázek"
+
+#: src/ViewHelper/type_string_map.php:416
+msgid "Watch section"
+msgstr "Sledovat sekci"
+
+#: src/ViewHelper/type_string_map.php:417
+msgid "Watch segment"
+msgstr "Sledovat segment"
+
+#: src/ViewHelper/type_string_map.php:418
+msgid "Watch folio"
+msgstr "Sledovat folio"
+
+#: src/ViewHelper/type_string_map.php:419
+msgid "Watch sheet"
+msgstr "Sledovat list"
+
+#: src/ViewHelper/type_string_map.php:420
+msgid "Watch entry"
+msgstr "Sledovat záznam"
+
+#: src/ViewHelper/type_string_map.php:422 src/ViewHelper/Scripto.php:521
+msgid "Now tracking media"
+msgstr "Nyní sledujete médium"
+
+#: src/ViewHelper/type_string_map.php:423
+msgid "Now tracking page"
+msgstr "Nyní sledujete stránku"
+
+#: src/ViewHelper/type_string_map.php:424
+msgid "Now tracking image"
+msgstr "Nyní sledujete obrázek"
+
+#: src/ViewHelper/type_string_map.php:425
+msgid "Now tracking section"
+msgstr "Nyní sledujete sekci"
+
+#: src/ViewHelper/type_string_map.php:426
+msgid "Now tracking segment"
+msgstr "Nyní sledujete segment"
+
+#: src/ViewHelper/type_string_map.php:427
+msgid "Now tracking folio"
+msgstr "Nyní sledujete folio"
+
+#: src/ViewHelper/type_string_map.php:428
+msgid "Now tracking sheet"
+msgstr "Nyní sledujete list"
+
+#: src/ViewHelper/type_string_map.php:429
+msgid "Now tracking entry"
+msgstr "Nyní sledujete záznam"
+
+#: src/ViewHelper/type_string_map.php:431
+msgid "Media successfully removed from your watchlist"
+msgstr "Médium bylo úspěšně odebráno ze seznamu sledovaných stránek"
+
+#: src/ViewHelper/type_string_map.php:432
+msgid "No longer tracking page"
+msgstr "Již nesledujete stránku"
+
+#: src/ViewHelper/type_string_map.php:433
+msgid "No longer tracking image"
+msgstr "Již nesledujete obrázek"
+
+#: src/ViewHelper/type_string_map.php:434
+msgid "No longer tracking section"
+msgstr "Již nesledujete sekci"
+
+#: src/ViewHelper/type_string_map.php:435
+msgid "No longer tracking segment"
+msgstr "Již nesledujete segment"
+
+#: src/ViewHelper/type_string_map.php:436
+msgid "No longer tracking folio"
+msgstr "Již nesledujete folio"
+
+#: src/ViewHelper/type_string_map.php:437
+msgid "No longer tracking sheet"
+msgstr "Již nesledujete list"
+
+#: src/ViewHelper/type_string_map.php:438
+msgid "No longer tracking entry"
+msgstr "Již nesledujete záznam"
+
+#: src/ViewHelper/type_string_map.php:445
+#: src/ViewHelper/type_string_map.php:465
+#: src/ViewHelper/type_string_map.php:470 src/Form/ProjectForm.php:207
+msgid "Transcription"
+msgstr "Přepis"
+
+#: src/ViewHelper/type_string_map.php:446
+#: src/ViewHelper/type_string_map.php:466
+#: src/ViewHelper/type_string_map.php:471 src/Form/ProjectForm.php:208
+msgid "Translation"
+msgstr "Překlad"
+
+#: src/ViewHelper/type_string_map.php:450
+msgid "Last transcribed"
+msgstr "Naposledy přepsáno"
+
+#: src/ViewHelper/type_string_map.php:451
+msgid "Last translated"
+msgstr "Naposledy přeloženo"
+
+#: src/ViewHelper/type_string_map.php:452
+msgid "Last described"
+msgstr "Naposledy popsáno"
+
+#: src/ViewHelper/type_string_map.php:454
+msgid "Not edited"
+msgstr "Neupraveno"
+
+#: src/ViewHelper/type_string_map.php:455
+msgid "Not transcribed"
+msgstr "Nepřepsáno"
+
+#: src/ViewHelper/type_string_map.php:456
+msgid "Not translated"
+msgstr "Nepřeloženo"
+
+#: src/ViewHelper/type_string_map.php:457
+msgid "Not described"
+msgstr "Nepopsáno"
+
+#: src/ViewHelper/type_string_map.php:460
+msgid "Transcribe"
+msgstr "Přepsat"
+
+#: src/ViewHelper/type_string_map.php:461
+msgid "Translate"
+msgstr "Přeložit"
+
+#: src/ViewHelper/type_string_map.php:462
+msgid "Describe"
+msgstr "Popsat"
+
+#: src/ViewHelper/type_string_map.php:475
+msgid "No transcription"
+msgstr "Bez přepisu"
+
+#: src/ViewHelper/type_string_map.php:476
+msgid "No translation"
+msgstr "Bez překladu"
+
+#: src/ViewHelper/breadcrumbs_route_map.php:15
+msgid "User contributions"
+msgstr "Příspěvky uživatele"
+
+#: src/ViewHelper/breadcrumbs_route_map.php:20
+msgid "User watchlist"
+msgstr "Sledované stránky uživatele"
+
+#: src/ViewHelper/breadcrumbs_route_map.php:30
+msgid "Review project"
+msgstr "Zkontrolovat projekt"
+
+#: src/ViewHelper/Scripto.php:519
+msgid "Track media"
+msgstr "Sledovat médium"
+
+#: src/ViewHelper/Scripto.php:522
+msgid "No longer tracking media"
+msgstr "Již nesledujete médium"
+
+#: src/Api/Representation/ScriptoItemRepresentation.php:11
+#: src/Api/Representation/ScriptoMediaRepresentation.php:12
+msgid "New"
+msgstr "Nové"
+
+#: src/Api/Representation/ScriptoItemRepresentation.php:12
+#: src/Api/Representation/ScriptoMediaRepresentation.php:13
+msgid "In progress"
+msgstr "Rozpracované"
+
+#: src/Api/Representation/ScriptoMediaRepresentation.php:465
+msgid "Confirmed only"
+msgstr "Pouze potvrzení uživatelé"
+
+#: src/Api/Representation/ScriptoMediaRepresentation.php:468
+msgid "Admin only"
+msgstr "Pouze správci"
+
+#: src/Api/Representation/ScriptoMediaRepresentation.php:481
+msgid "Open to all"
+msgstr "Otevřeno všem"
+
+#: src/Api/Adapter/ScriptoProjectAdapter.php:74
+msgid "An owner must have an ID"
+msgstr "Vlastník musí mít ID"
+
+#: src/Api/Adapter/ScriptoProjectAdapter.php:77
+msgid "An item set must have an ID"
+msgstr "Sada položek musí mít ID"
+
+#: src/Api/Adapter/ScriptoProjectAdapter.php:80
+msgid "A property must have an ID"
+msgstr "Vlastnost musí mít ID"
+
+#: src/Api/Adapter/ScriptoProjectAdapter.php:177
+msgid "A Scripto project title must not be null"
+msgstr "Název projektu Scripto nesmí být null"
+
+#: src/Api/Adapter/ScriptoMediaAdapter.php:46
+msgid ""
+"The Scripto\\Api\\Adapter\\ScriptoMediaAdapter adapter does not implement "
+"the create operation."
+msgstr ""
+"Adaptér Scripto\\Api\\Adapter\\ScriptoMediaAdapter neimplementuje operaci "
+"vytvoření."
+
+#: src/Api/Adapter/ScriptoMediaAdapter.php:170
+msgid "A Scripto item must not be null."
+msgstr "Položka Scripto nesmí být null."
+
+#: src/Api/Adapter/ScriptoMediaAdapter.php:173
+msgid "A media must not be null."
+msgstr "Médium nesmí být null."
+
+#: src/Api/Adapter/ScriptoMediaAdapter.php:179
+msgid "Invalid completed revision ID."
+msgstr "Neplatné ID dokončené revize."
+
+#: src/Api/Adapter/ScriptoMediaAdapter.php:186
+msgid "Invalid approved revision ID."
+msgstr "Neplatné ID schválené revize."
+
+#: src/Api/Adapter/ScriptoItemAdapter.php:37
+msgid ""
+"The Scripto\\Api\\Adapter\\ScriptoItemAdapter adapter does not implement the"
+" create operation."
+msgstr ""
+"Adaptér Scripto\\Api\\Adapter\\ScriptoItemAdapter neimplementuje operaci "
+"vytvoření."
+
+#: src/Api/Adapter/ScriptoItemAdapter.php:127
+msgid "A Scripto project must not be null"
+msgstr "Projekt Scripto nesmí být null"
+
+#: src/Api/Adapter/ScriptoItemAdapter.php:130
+msgid "An item must not be null"
+msgstr "Položka nesmí být null"
+
+#: src/Controller/PublicApp/IndexController.php:52
+msgid ""
+"Your Scripto account has been created! Please check your email for a link to"
+" activate your account."
+msgstr ""
+"Váš účet Scripto byl vytvořen! Zkontrolujte prosím svůj e-mail, kde najdete "
+"odkaz k aktivaci účtu."
+
+#: src/Controller/PublicApp/IndexController.php:60
+msgid ""
+"Could not reach MediaWiki to create your account. Please try again in a "
+"moment."
+msgstr ""
+"Nepodařilo se spojit s MediaWiki pro vytvoření vašeho účtu. Zkuste to prosím"
+" za chvíli znovu."
+
+#: src/Controller/PublicApp/MediaController.php:153
+msgid ""
+"MediaWiki is not allowing you to edit this page. If you were able to edit it"
+" a moment ago, this may be a temporary limit on your edit rate, and trying "
+"again shortly will work."
+msgstr ""
+"MediaWiki vám nedovoluje tuto stránku upravit. Pokud jste ji mohli upravit "
+"před chvílí, může jít o dočasný limit počtu úprav a za krátkou chvíli by to "
+"mělo znovu fungovat."
+
+#: src/Controller/PublicApp/MediaController.php:174
+msgid ""
+"MediaWiki is not allowing you to edit this page, so your changes were not "
+"saved. If you were able to edit it a moment ago, this may be a temporary "
+"limit on your edit rate, and saving again shortly will work."
+msgstr ""
+"MediaWiki vám nedovoluje tuto stránku upravit, takže vaše změny nebyly "
+"uloženy. Pokud jste ji mohli upravit před chvílí, může jít o dočasný limit "
+"počtu úprav a uložení za krátkou chvíli by mělo znovu fungovat."
+
+#: src/Controller/PublicApp/MediaController.php:176
+#: src/Controller/Admin/MediaController.php:150
+#: src/Controller/Admin/MediaController.php:248
+msgid "Scripto media successfully updated."
+msgstr "Médium Scripto bylo úspěšně aktualizováno."
+
+#: src/Controller/PublicApp/MediaController.php:229
+msgid ""
+"Could not reach MediaWiki to save this page. Your changes were not saved. "
+"Please try again in a moment."
+msgstr ""
+"Nepodařilo se spojit s MediaWiki pro uložení této stránky. Vaše změny nebyly"
+" uloženy. Zkuste to prosím za chvíli znovu."
+
+#: src/Controller/Admin/MediaController.php:93
+#: src/Controller/Admin/MediaController.php:216
+msgid "Scripto media revision successfully reverted."
+msgstr "Revize média Scripto byla úspěšně vrácena."
+
+#: src/Controller/Admin/MediaController.php:354
+#: src/Controller/Admin/MediaController.php:441
+msgid "Scripto media successfully edited"
+msgstr "Médium Scripto bylo úspěšně upraveno"
+
+#: src/Controller/Admin/ProjectController.php:44
+msgid "Scripto project successfully created."
+msgstr "Projekt Scripto byl úspěšně vytvořen."
+
+#: src/Controller/Admin/ProjectController.php:77
+msgid "Scripto project successfully edited."
+msgstr "Projekt Scripto byl úspěšně upraven."
+
+#: src/Controller/Admin/ProjectController.php:104
+msgid "Scripto project successfully deleted"
+msgstr "Projekt Scripto byl úspěšně smazán"
+
+#: src/Controller/Admin/ProjectController.php:154
+#, php-format
+msgid "Syncing Scripto project. This may take a while. %s"
+msgstr "Probíhá synchronizace projektu Scripto. To může chvíli trvat. %s"
+
+#: src/Controller/Admin/ProjectController.php:179
+#, php-format
+msgid "Importing Scripto project text. This may take a while. %s"
+msgstr "Probíhá import textu projektu Scripto. To může chvíli trvat. %s"
+
+#: src/Controller/Admin/ProjectController.php:204
+#, php-format
+msgid "Unimporting Scripto project text. This may take a while. %s"
+msgstr ""
+"Probíhá rušení importu textu projektu Scripto. To může chvíli trvat. %s"
+
+#: src/Controller/Admin/ItemController.php:31
+#, php-format
+msgid "This project has no item set. %s"
+msgstr "Tento projekt nemá nastavenou sadu položek. %s"
+
+#: src/Controller/Admin/ItemController.php:42
+#, php-format
+msgid "This project has no property. %s"
+msgstr "Tento projekt nemá nastavenou vlastnost. %s"
+
+#: src/Form/ProjectImportForm.php:14
+msgid "Import project"
+msgstr "Importovat projekt"
+
+#: src/Form/MediaForm.php:14
+msgid "Toggle complete"
+msgstr "Přepnout dokončení"
+
+#: src/Form/MediaForm.php:27
+msgid "Complete action"
+msgstr "Akce pro dokončení"
+
+#: src/Form/MediaForm.php:28 src/Form/MediaForm.php:53
+msgid "Select action:"
+msgstr "Vyberte akci:"
+
+#: src/Form/MediaForm.php:39
+msgid "Toggle approved"
+msgstr "Přepnout schválení"
+
+#: src/Form/MediaForm.php:52
+msgid "Approved action"
+msgstr "Akce pro schválení"
+
+#: src/Form/MediaForm.php:64 src/Form/MediaBatchForm.php:44
+msgid "Protection level"
+msgstr "Úroveň ochrany"
+
+#: src/Form/MediaForm.php:66 src/Form/MediaBatchForm.php:47
+msgid "Allow all users"
+msgstr "Povolit všem uživatelům"
+
+#: src/Form/MediaForm.php:67 src/Form/MediaBatchForm.php:48
+msgid "Allow only confirmed users"
+msgstr "Povolit pouze potvrzeným uživatelům"
+
+#: src/Form/MediaForm.php:68 src/Form/MediaBatchForm.php:49
+msgid "Allow only administrators"
+msgstr "Povolit pouze správcům"
+
+#: src/Form/MediaForm.php:79 src/Form/MediaBatchForm.php:57
+msgid "Protection expiry"
+msgstr "Vypršení ochrany"
+
+#: src/Form/MediaForm.php:81 src/Form/MediaBatchForm.php:59
+msgid "infinite"
+msgstr "bez omezení"
+
+#: src/Form/MediaForm.php:82 src/Form/MediaBatchForm.php:60
+msgid "1 hour"
+msgstr "1 hodina"
+
+#: src/Form/MediaForm.php:84 src/Form/MediaBatchForm.php:62
+msgid "1 week"
+msgstr "1 týden"
+
+#: src/Form/MediaForm.php:85 src/Form/MediaBatchForm.php:63
+msgid "2 weeks"
+msgstr "2 týdny"
+
+#: src/Form/MediaForm.php:86 src/Form/MediaBatchForm.php:64
+msgid "1 month"
+msgstr "1 měsíc"
+
+#: src/Form/MediaForm.php:87 src/Form/MediaBatchForm.php:65
+msgid "3 months"
+msgstr "3 měsíce"
+
+#: src/Form/MediaForm.php:88 src/Form/MediaBatchForm.php:66
+msgid "6 months"
+msgstr "6 měsíců"
+
+#: src/Form/MediaForm.php:89 src/Form/MediaBatchForm.php:67
+msgid "1 year"
+msgstr "1 rok"
+
+#: src/Form/MediaPublicAppForm.php:24
+msgid "Change summary"
+msgstr "Shrnutí změn"
+
+#: src/Form/MediaPublicAppForm.php:26
+msgid "Summarize your changes"
+msgstr "Stručně shrňte své změny"
+
+#: src/Form/MediaPublicAppForm.php:34
+msgid "Mark complete"
+msgstr "Označit jako dokončené"
+
+#: src/Form/MediaBatchForm.php:14
+msgid "Completion status"
+msgstr "Stav dokončení"
+
+#: src/Form/MediaBatchForm.php:16
+msgid "Complete"
+msgstr "Dokončeno"
+
+#: src/Form/MediaBatchForm.php:17
+msgid "Incomplete"
+msgstr "Nedokončeno"
+
+#: src/Form/MediaBatchForm.php:29
+msgid "Approval status"
+msgstr "Stav schválení"
+
+#: src/Form/MediaBatchForm.php:75
+msgid "Watchlist status"
+msgstr "Stav sledování"
+
+#: src/Form/MediaBatchForm.php:77
+msgid "Watch"
+msgstr "Sledovat"
+
+#: src/Form/MediaBatchForm.php:78
+msgid "Unwatch"
+msgstr "Přestat sledovat"
+
+#: src/Form/ProjectUnimportForm.php:14
+msgid "Unimport project"
+msgstr "Zrušit import projektu"
+
+#: src/Form/ScriptoLogoutForm.php:15
+msgid "Log out"
+msgstr "Odhlásit se"
+
+#: src/Form/CreateAccountForm.php:14 src/Form/ScriptoLoginForm.php:15
+msgid "Username"
+msgstr "Uživatelské jméno"
+
+#: src/Form/CreateAccountForm.php:44
+msgid "Email address"
+msgstr "E-mailová adresa"
+
+#: src/Form/CreateAccountForm.php:54
+msgid "Real name"
+msgstr "Skutečné jméno"
+
+#: src/Form/CreateAccountForm.php:61
+msgid "Create your account"
+msgstr "Vytvořit účet"
+
+#: src/Form/ModuleConfigForm.php:27
+msgid "MediaWiki API URL"
+msgstr "URL adresa API MediaWiki"
+
+#: src/Form/ModuleConfigForm.php:28
+msgid "Enter the URL to your MediaWiki API endpoint."
+msgstr "Zadejte adresu URL koncového bodu API vaší instance MediaWiki."
+
+#: src/Form/ModuleConfigForm.php:55
+#, php-format
+msgid ""
+"Invalid MediaWiki API. The URL must resolve to a MediaWiki API endpoint and "
+"the MediaWiki version must be %s or greater."
+msgstr ""
+"Neplatné rozhraní API MediaWiki. Adresa URL musí ukazovat na koncový bod API"
+" MediaWiki a verze MediaWiki musí být %s nebo novější."
+
+#: src/Form/RevisionRevertForm.php:14
+msgid "Confirm reversion"
+msgstr "Potvrdit vrácení"
+
+#: src/Form/ProjectForm.php:18
+msgid "Enter the title of this project."
+msgstr "Zadejte název tohoto projektu."
+
+#: src/Form/ProjectForm.php:31
+msgid ""
+"Select the item set used to synchronize project items. Once synchronized, "
+"this project will contain every item in this item set."
+msgstr ""
+"Vyberte sadu položek používanou pro synchronizaci položek projektu. Po "
+"synchronizaci bude tento projekt obsahovat každou položku z této sady "
+"položek."
+
+#: src/Form/ProjectForm.php:37
+msgid "Select an item set"
+msgstr "Vyberte sadu položek"
+
+#: src/Form/ProjectForm.php:47
+msgid "Select the property used to store imported content."
+msgstr "Vyberte vlastnost používanou k ukládání importovaného obsahu."
+
+#: src/Form/ProjectForm.php:63
+msgid ""
+"Select media types to include in the project. If empty, all media will be "
+"included."
+msgstr ""
+"Vyberte typy médií, které mají být zahrnuty do projektu. Pokud zůstane pole "
+"prázdné, budou zahrnuta všechna média."
+
+#: src/Form/ProjectForm.php:64
+msgid "[Media without media type]"
+msgstr "[Média bez typu média]"
+
+#: src/Form/ProjectForm.php:72
+msgid "Select media types"
+msgstr "Vyberte typy médií"
+
+#: src/Form/ProjectForm.php:81
+msgid "Enter the description of this project."
+msgstr "Zadejte popis tohoto projektu."
+
+#: src/Form/ProjectForm.php:92
+msgid "Guidelines"
+msgstr "Pokyny"
+
+#: src/Form/ProjectForm.php:93
+msgid "Enter guidelines for producing content for this project."
+msgstr "Zadejte pokyny pro tvorbu obsahu v tomto projektu."
+
+#: src/Form/ProjectForm.php:104
+msgid "Create account text"
+msgstr "Text pro vytvoření účtu"
+
+#: src/Form/ProjectForm.php:105
+msgid "Enter text for the create account page of this project."
+msgstr "Zadejte text pro stránku vytvoření účtu tohoto projektu."
+
+#: src/Form/ProjectForm.php:117
+msgid "Enter the language of your content using an IETF language tag."
+msgstr "Zadejte jazyk vašeho obsahu pomocí jazykové značky IETF."
+
+#: src/Form/ProjectForm.php:143
+msgid "Select the default layout for public browse views."
+msgstr "Vyberte výchozí rozvržení pro veřejné procházení."
+
+#: src/Form/ProjectForm.php:155
+msgid "Filter approved"
+msgstr "Filtrovat schválené"
+
+#: src/Form/ProjectForm.php:156
+msgid "Filter out approved items from the public browse view."
+msgstr "Skrýt schválené položky z veřejného přehledu."
+
+#: src/Form/ProjectForm.php:165
+msgid ""
+"Select the type of item covered by this project. This is used to clarify the"
+" interface, if needed."
+msgstr ""
+"Vyberte typ položky, kterým se tento projekt zabývá. Slouží k upřesnění "
+"rozhraní, pokud je potřeba."
+
+#: src/Form/ProjectForm.php:166
+msgid "Generic item"
+msgstr "Obecná položka"
+
+#: src/Form/ProjectForm.php:184
+msgid ""
+"Select the type of media covered by this project. This is used to clarify "
+"the interface, if needed."
+msgstr ""
+"Vyberte typ média, kterým se tento projekt zabývá. Slouží k upřesnění "
+"rozhraní, pokud je potřeba."
+
+#: src/Form/ProjectForm.php:185
+msgid "Generic media"
+msgstr "Obecné médium"
+
+#: src/Form/ProjectForm.php:203
+msgid ""
+"Select the type of content covered by this project. This is used to clarify "
+"the interface, if needed."
+msgstr ""
+"Vyberte typ obsahu, kterým se tento projekt zabývá. Slouží k upřesnění "
+"rozhraní, pokud je potřeba."
+
+#: src/Form/ProjectForm.php:204
+msgid "Generic content"
+msgstr "Obecný obsah"
+
+#: vocabs/scripto.n3
+msgid "A plain text representation of the content of a resource."
+msgstr "Prostý text představující obsah zdroje."
+
+#: vocabs/scripto.n3
+msgid "transcription"
+msgstr "přepis"
+
+#: vocabs/scripto.n3
+msgid "A transcription of a resource."
+msgstr "Přepis zdroje."
+
+#: vocabs/scripto.n3
+msgid "translation"
+msgstr "překlad"
+
+#: vocabs/scripto.n3
+msgid "A translation of a resource."
+msgstr "Překlad zdroje."
